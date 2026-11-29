@@ -1,0 +1,260 @@
+[
+  {
+    "query": "일본인 관광객",
+    "observed_at": "2026-11-29T14:22:53.302185+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%9D%BC%EB%B3%B8%EC%9D%B8+%EA%B4%80%EA%B4%91%EA%B0%9D",
+    "raw": [
+      "일본인 관광객",
+      [
+        "일본인 관광객",
+        "일본인 관광객 디시",
+        "일본인 관광객 수",
+        "일본인 관광객 많은 곳",
+        "일본인 관광객 통계",
+        "일본인 관광객 사망",
+        "일본인 관광객 음주운전 사고",
+        "일본인 관광객 폭행",
+        "일본인 관광객 증가",
+        "일본인 관광객 교통 사고"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "query": "일본인 관광객 마케팅",
+    "observed_at": "2026-11-29T14:22:53.250902+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%9D%BC%EB%B3%B8%EC%9D%B8+%EA%B4%80%EA%B4%91%EA%B0%9D+%EB%A7%88%EC%BC%80%ED%8C%85",
+    "raw": [
+      "일본인 관광객 마케팅",
+      []
+    ]
+  },
+  {
+    "query": "일본인 마케팅",
+    "observed_at": "2026-11-29T14:22:53.248065+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%9D%BC%EB%B3%B8%EC%9D%B8+%EB%A7%88%EC%BC%80%ED%8C%85",
+    "raw": [
+      "일본인 마케팅",
+      [
+        "일본인 마케팅",
+        "일본인 마케팅 채용",
+        "일본인 플루 언서 마케팅"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            8,
+            30
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "query": "외국인 관광객 마케팅",
+    "observed_at": "2026-11-29T14:22:53.249484+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%99%B8%EA%B5%AD%EC%9D%B8+%EA%B4%80%EA%B4%91%EA%B0%9D+%EB%A7%88%EC%BC%80%ED%8C%85",
+    "raw": [
+      "외국인 관광객 마케팅",
+      [
+        "외국인 관광객 마케팅",
+        "외국인 관광객 유치 마케팅"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            30
+          ],
+          [
+            8,
+            30
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "query": "외국인 마케팅",
+    "observed_at": "2026-11-29T14:22:53.691031+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%99%B8%EA%B5%AD%EC%9D%B8+%EB%A7%88%EC%BC%80%ED%8C%85",
+    "raw": [
+      "외국인 마케팅",
+      [
+        "외국인 마케팅",
+        "외국인 마케팅 업체",
+        "외국인 마케팅 채용",
+        "외국인 마케팅 대행사",
+        "외국인 관광객 마케팅",
+        "외국인 환자 유치 마케팅",
+        "외국인 대상 마케팅",
+        "외국인 관광객 유치 마케팅",
+        "올리브영 외국인 마케팅",
+        "토스 외국인 마케팅"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            5,
+            30
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "query": "일본 관광객",
+    "observed_at": "2026-11-29T14:22:53.701443+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%9D%BC%EB%B3%B8+%EA%B4%80%EA%B4%91%EA%B0%9D",
+    "raw": [
+      "일본 관광객",
+      [
+        "일본 관광객 수",
+        "일본 관광객",
+        "일본 관광객 통계",
+        "일본 관광객 순위",
+        "일본 관광객 세금",
+        "일본 관광객 수 통계",
+        "일본 관광객 요금",
+        "일본 관광객 2배",
+        "일본 관광객 추이",
+        "일본 관광객 비율"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ],
+          [
+            512
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "query": "일본인 고객",
+    "observed_at": "2026-11-29T14:22:53.710662+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%9D%BC%EB%B3%B8%EC%9D%B8+%EA%B3%A0%EA%B0%9D",
+    "raw": [
+      "일본인 고객",
+      []
+    ]
+  },
+  {
+    "query": "일본인 관광객 재방문",
+    "observed_at": "2026-11-29T14:22:53.565852+09:00",
+    "status": 200,
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%9D%BC%EB%B3%B8%EC%9D%B8+%EA%B4%80%EA%B4%91%EA%B0%9D+%EC%9E%AC%EB%B0%A9%EB%AC%B8",
+    "raw": [
+      "일본인 관광객 재방문",
+      []
+    ]
+  }
+]
