@@ -1,5 +1,7 @@
 # 인사이트 GIF 다음 적용 목록 — 2026-11-25
 
+**2026-11-29 현재 상태:** 1번 페슈GIF 공식 적용 완료 유지. **2번 GEO는 첫H2아래 커피머신 사진 + 두번째절 첫문단뒤 새 설치·교육 안내4.5초GIF를 공식 적용·main ecdddd2 배포/검증 완료.** BLINKAD_GEO_MEDIA_DEPLOYED_20261129.md 참조. 3·4번은 미제작 후보로 유지한다. 아래11/25 미완료 표기는 당시 이력이며 이 최신 상태로 대체된다.
+
 **최신 검토 방향:** 형님이2번GIF를추상적이라고지적하며커피머신일반사진을제안. 사진1장을넣은본문검토를추가했으며공식본문은미수정이다. BLINKAD_GEO_COFFEE_PHOTO_REVIEW_20261125.md 참조. 기존GIF는비교용으로보존한다.
 
 **최신 수행(11/25):** 1번 페슈 GIF는 main2570fbf·Vercel 공식배포 완료. 2번GEO는4.8초 GIF 제작·HTTPS 검토 공유 완료이며 공식본문 미적용. 이 수행결과와 BLINKAD_PECHE_BODY_DEPLOYED_20261125.md / BLINKAD_GEO_SERVICE_DESCRIPTION_GIF_20261125.md를 아래 이전 목록 상태보다 우선한다.
@@ -12,8 +14,8 @@
 
 | 순서 | 글 | 상태 | 보여줄 장면 |
 |---|---|---|---|
-| 1 | [병원 소개·의료진·진료 안내를 검색 가능한 페이지로 구성하는 법](https://www.blinkad.kr/blog/hospital-website-content-structure) | 페슈 GIF 검토본 적용 완료·공식 배포 전 | 메인에서 전체 시술 메뉴를 선택하고 진료 목록을 확인하는 4초 실제 화면 편집본. 줌·커서 등 다듬기 제안은 아직 미실행. |
-| 2 | [GEO 마케팅, AI가 설명하는 브랜드 이미지까지 살펴봐야 합니다](https://www.blinkad.kr/blog/geo-marketing-brand-description) | 새 GIF 미제작·후보 | 가상 커피머신 업체의 판매·설치·교육 중 소개에서 빠진 업무를 강조. 실제 AI 검색 결과가 바뀌는 성과처럼 표현하지 않는다. |
+| 1 | [병원 소개·의료진·진료 안내를 검색 가능한 페이지로 구성하는 법](https://www.blinkad.kr/blog/hospital-website-content-structure) | 페슈 GIF 공식 적용·main2570fbf 배포 완료 | 메인에서 전체 시술 메뉴를 선택하고 진료 목록을 확인하는4초 실제 화면 편집본. 11/29 기존figure1개 유지 확인. |
+| 2 | [GEO 마케팅, AI가 설명하는 브랜드 이미지까지 살펴봐야 합니다](https://www.blinkad.kr/blog/geo-marketing-brand-description) | 사진+새4.5초GIF 공식 적용·main ecdddd2 배포 완료 | 첫H2아래 커피머신 사진·두번째절 첫문단뒤 설치·교육 메뉴 클릭→현장설치/초기설정·기본조작/세척 안내. 가상 업체 화면 예시, 옛 추상GIF 미사용. |
 | 3 | [외국인 관광객은 어떤 카페를 저장하고 방문할까? 카페 마케팅 방법](https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes) | 새 GIF 미제작·후보 | 카페 카드에서 영업시간·메뉴/가격·입구 정보를 확인하고 길찾기로 이어지는 3~5초 장면. 실제 매장 선정·자료는 미확정이며 길찾기를 방문 성과로 취급하지 않는다. |
 | 4 | [홈페이지 SEO, 우리를 모르는 신규 고객의 검색어는 어떻게 고를까요?](https://www.blinkad.kr/blog/homepage-seo-new-customer-keywords) | 새 GIF 미제작·후보 | A피부과 / 기미 치료 피부과 / 강남 기미 피부과를 검색 의도에 맞춰 비교. 가상 예시이며 검색량·실순위로 표시하지 않는다. |
 

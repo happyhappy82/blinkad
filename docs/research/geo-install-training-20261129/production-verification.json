@@ -1,0 +1,39 @@
+{
+  "base": "https://www.blinkad.kr",
+  "photo_after_first_h2": true,
+  "gif_after_second_section_first_paragraph": true,
+  "figures": 2,
+  "original_article_text_equal": true,
+  "canonical_equal": true,
+  "asset_bytes_match_source": {
+    "geo-coffee-machine.jpg": {
+      "bytes": 184185,
+      "sha256": "33c904341b5f65b2c1899967e5eaeadaa03a6ce0f0be519393b6de54f34cab3f"
+    },
+    "coffee-install-training-guide.gif": {
+      "bytes": 2494412,
+      "sha256": "ae461f80cb4eec4512b635dca147b20c48b7d5dbc78ddb7976321849b1447c6e"
+    },
+    "coffee-install-training-guide.png": {
+      "bytes": 41269,
+      "sha256": "6dd327815cab4fb7c1619eeccc6bb67602673b2d728c61f6d0d2c488e58620a8"
+    }
+  },
+  "existing_three_figures_preserved": [
+    {
+      "slug": "hospital-website-content-structure",
+      "figures": 1,
+      "marker": "clinic-navigation-demo"
+    },
+    {
+      "slug": "add-multilingual-pages-existing-hospital-website",
+      "figures": 1,
+      "marker": "language-switch-demo"
+    },
+    {
+      "slug": "google-jidoeneun-naoneunde-mun-euiga-eobsdamyeon-eodibuteo-bolkka",
+      "figures": 1,
+      "marker": "inquiry-gap-demo"
+    }
+  ]
+}

@@ -14,11 +14,15 @@
       "order": 2,
       "title": "GEO 마케팅, AI가 설명하는 브랜드 이미지까지 살펴봐야 합니다",
       "url": "https://www.blinkad.kr/blog/geo-marketing-brand-description",
-      "state": "GIF 제작/공유 완료 후 추상적이라는 사용자 의견으로 커피머신 사진 대안 본문 검토 추가·공식본문 미적용",
+      "state": "Production deployed: photo and new 4.5s installation/training walkthrough; main ecdddd2",
       "idea": "가상 커피머신 업체의 판매·설치·교육 중 소개에서 빠진 업무를 강조. 실제 AI 검색 결과가 바뀌는 성과처럼 표현하지 않는다.",
       "preview": "https://petition-transcripts-possibly-boot.trycloudflare.com/geo-brand/",
       "photo_preview": "https://petition-transcripts-possibly-boot.trycloudflare.com/blog/geo-marketing-brand-description/",
-      "photo_position": "Immediately below 소개가 달라지면 고객이 기대하는 것도 달라집니다 h2, before its first paragraph"
+      "photo_position": "Immediately below 소개가 달라지면 고객이 기대하는 것도 달라집니다 h2, before its first paragraph",
+      "production_commit": "ecdddd2c09517b9e5935c61504fe88c763e40998",
+      "production_gif": "https://www.blinkad.kr/media/insights/coffee-install-training-guide.gif",
+      "gif_position": "After first paragraph of second H2 section",
+      "old_abstract_gif": "preserved only; not used in official article"
     },
     {
       "order": 3,
@@ -44,5 +48,7 @@
       "url": "https://www.blinkad.kr/blog/google-jidoeneun-naoneunde-mun-euiga-eobsdamyeon-eodibuteo-bolkka",
       "commit": "006cf97"
     }
-  ]
+  ],
+  "updated_date_kst": "2026-11-29",
+  "latest_scope": "Photo and new installation/training walkthrough GIF applied to actual GEO article; main ecdddd2; production READY and verified."
 }

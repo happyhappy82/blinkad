@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>커피머신 설치·교육 안내 — 가상 업체 화면 예시</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:960px;height:600px;overflow:hidden}
+body{background:#eae7e1;color:#34362e;font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;-webkit-font-smoothing:antialiased}
+.label{position:absolute;top:9px;left:28px;font-size:14px;color:#77786f;letter-spacing:.04em}
+#browser{position:absolute;left:24px;top:38px;width:912px;height:532px;background:#fffefb;border:1px solid #d1d0c7;border-radius:13px;overflow:hidden;box-shadow:0 12px 25px #363a2a18;transform-origin:100% 0%}
+.bar{height:30px;background:#f0efea;border-bottom:1px solid #e0dfd7;display:flex;align-items:center;padding:0 16px;gap:6px}.dot{height:7px;width:7px;border-radius:50%;background:#c8c7be}.address{margin-left:24px;font-size:11px;color:#828279;letter-spacing:.04em}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;padding:0 34px;border-bottom:1px solid #e5e5db;background:#fffefb}
+.brand{display:flex;align-items:center;gap:12px}.brand b{font-family:Georgia,serif;font-size:29px;letter-spacing:.07em;font-weight:400}.brand small{font-size:10px;line-height:1.5;letter-spacing:.12em;border-left:1px solid #bebfb1;padding-left:13px;color:#7b806f}
+a{color:inherit;text-decoration:none}.home-link{font-size:19px;color:#777d6d;margin-left:auto;margin-right:26px}
+#guide-link{display:flex;align-items:center;gap:23px;height:52px;padding:0 20px;border:1px solid #747d62;border-radius:4px;font-size:25px;letter-spacing:-.6px;font-weight:500;background:#fffefb;white-space:nowrap}#guide-link span{font-size:24px;color:#7d856e}#guide-link:hover,#guide-link[aria-current=page]{background:#edf0e5}
+#home{position:relative;height:414px;background:#f4f3ec;overflow:hidden}.hero-image{position:absolute;right:0;top:0;width:440px;height:414px;object-fit:cover;object-position:66% center}.copy{position:relative;padding:40px 0 0 36px;width:473px}.eyebrow{font-size:12px;letter-spacing:.17em;color:#7a8369;margin-bottom:22px}
+h1{margin:0;font-size:43px;line-height:1.32;letter-spacing:-1.9px;font-weight:550}.intro{font-size:20px;line-height:1.7;color:#818477;margin:22px 0 0;letter-spacing:-.4px}.line{height:1px;width:367px;background:#d9ddcf;margin-top:29px}.meta{margin-top:16px;font-size:15px;color:#7f8770;letter-spacing:.03em}
+#guide{height:414px;padding:28px 36px;background:#fffefb}#guide h1{font-size:42px;margin-bottom:23px;letter-spacing:-1.4px}#guide .eyebrow{margin:0 0 10px;font-size:11px}
+.row{display:grid;grid-template-columns:150px 1fr;align-items:center;min-height:112px;border-top:1px solid #d9ddcf}.row:last-child{border-bottom:1px solid #d9ddcf}.row-label{display:flex;gap:14px;align-items:center;font-size:29px;font-weight:500;letter-spacing:-1px}.number{font-size:15px;font-family:Georgia,serif;color:#8e977e;letter-spacing:0}.detail{font-size:36px;letter-spacing:-1.4px;white-space:nowrap;font-weight:450;color:#4a5340}
+[hidden]{display:none!important}#pointer{position:absolute;left:0;top:0;width:25px;height:31px;pointer-events:none;filter:drop-shadow(0 2px 2px #0002);z-index:4}#ripple{position:absolute;width:26px;height:26px;border:1.6px solid #788664;border-radius:50%;opacity:0;pointer-events:none;z-index:3}
+</style>
+<div class="label">가상 업체 화면 예시</div>
+<div id="browser">
+ <div class="bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="address" id="address">coffee.example</span></div>
+ <header><a href="#home" class="brand" aria-label="예시 홈페이지"><b>COFFEE</b><small>EQUIPMENT<br>&amp; SERVICE</small></a><a class="home-link" href="#home">제품 소개</a><a id="guide-link" href="#installation-training">설치·교육 안내 <span>↗</span></a></header>
+ <main id="home"><img class="hero-image" src="coffee-machine.jpg" width="440" height="414" alt="커피머신 예시 사진"><div class="copy"><div class="eyebrow">COFFEE EQUIPMENT</div><h1>커피머신 선택부터<br>첫 사용까지.</h1><p class="intro">매장에 맞는 장비를 고르고,<br>설치와 사용 교육을 함께 안내합니다.</p><div class="line"></div><div class="meta">커피머신 · 그라인더 · 설치 · 교육</div></div></main>
+ <main id="guide" hidden><div class="eyebrow">INSTALLATION &amp; TRAINING</div><h1>설치부터 사용 교육까지</h1><div class="row"><div class="row-label"><span class="number">01</span>설치</div><div class="detail">현장 설치 · 초기 설정</div></div><div class="row"><div class="row-label"><span class="number">02</span>교육</div><div class="detail">기본 조작 · 세척</div></div></main>
+</div>
+<svg id="pointer" viewBox="0 0 24 30" aria-hidden="true"><path d="M3 2v23l6-6 4 9 4-2-4-8 8-1Z" fill="white" stroke="#303b2a" stroke-width="1.5" stroke-linejoin="round"/></svg><div id="ripple"></div>
+<script>
+const browser=document.getElementById('browser'),link=document.getElementById('guide-link'),home=document.getElementById('home'),guide=document.getElementById('guide'),pointer=document.getElementById('pointer'),ripple=document.getElementById('ripple');
+function showGuide(show){home.hidden=show;guide.hidden=!show;link.toggleAttribute('aria-current',show);if(show)link.setAttribute('aria-current','page');document.getElementById('address').textContent=show?'coffee.example/installation-training':'coffee.example';window.demoView=show?'guide':'home'}
+link.addEventListener('click',()=>showGuide(true));document.querySelectorAll('a[href="#home"]').forEach(a=>a.addEventListener('click',()=>showGuide(false)));
+const clamp=x=>Math.max(0,Math.min(1,x)),ease=x=>{x=clamp(x);return x*x*(3-2*x)},mix=(a,b,v)=>a+(b-a)*v;
+window.setDemoTime=ms=>{
+ ms=Math.max(0,Math.min(4499,ms));
+ const zoom=ms<1250?mix(1,1.28,ease((ms-650)/600)):mix(1.28,1,ease((ms-1600)/650));
+ browser.style.transform=`scale(${zoom})`;
+ if(ms<1450){if(window.demoView!=='home')showGuide(false)}else if(window.demoView!=='guide')link.click();
+ const r=link.getBoundingClientRect(),travel=ease((ms-550)/750);
+ let x=mix(545,r.x+r.width*.7,travel),y=mix(398,r.y+r.height*.57,travel);
+ if(ms>1700){const exit=ease((ms-1700)/600);x=mix(x,875,exit);y=mix(y,508,exit)}
+ pointer.style.transform=`translate(${x}px,${y}px)`;pointer.style.opacity=ms<2350?'1':String(1-ease((ms-2350)/250));
+ const click=clamp((ms-1450)/300);ripple.style.transform=`translate(${x-12}px,${y-12}px) scale(${.6+click})`;ripple.style.opacity=ms>=1450&&ms<1750?String((1-click)*.7):'0';
+ window.demoState={ms,view:window.demoView,zoom};
+};
+showGuide(location.hash==='#installation-training');
+if(new URLSearchParams(location.search).has('capture'))window.setDemoTime(0);else{pointer.style.display='none';ripple.style.display='none'}
+</script>
+</html>

@@ -1,0 +1,52 @@
+{
+  "date_kst": "2026-11-29",
+  "method": "Working fictional HTML homepage; real Ego click validated; deterministic DOM click replay and camera/cursor composition; Ego screenshots; FFmpeg GIF encoding",
+  "seconds": 4.5,
+  "frames": 90,
+  "fps": 20,
+  "size": [
+    960,
+    600
+  ],
+  "credits_spent": 0,
+  "final_hold_seconds": 1.9,
+  "functional_menu_click_verified": true,
+  "photo_source": "https://unsplash.com/photos/espresso-machine-and-grinder-in-cafe-RuJWgkv0Shg",
+  "photo_author": "Ali Aziz",
+  "license": "https://unsplash.com/license",
+  "fictional_example": true,
+  "files": {
+    "coffee-install-training-guide.png": {
+      "bytes": 41269,
+      "sha256": "6dd327815cab4fb7c1619eeccc6bb67602673b2d728c61f6d0d2c488e58620a8"
+    },
+    "guide.png": {
+      "bytes": 42110,
+      "sha256": "3f45c7c2735c86c01e6243e8dee6cf7887abb276a1e948c566380d4b91c715e0"
+    },
+    "coffee-machine.jpg": {
+      "bytes": 184185,
+      "sha256": "33c904341b5f65b2c1899967e5eaeadaa03a6ce0f0be519393b6de54f34cab3f"
+    },
+    "sample.html": {
+      "bytes": 6924,
+      "sha256": "27be98394fb6f38cdaa15e6093b2dfde5c6721450918d79f015f9dcceb12bd93"
+    },
+    "home.png": {
+      "bytes": 264516,
+      "sha256": "2845e5ad8c20869088fa8a25f4e7f560e4d47feaca87b22b62bb9edef5dd6d43"
+    },
+    "coffee-install-training-guide.mp4": {
+      "bytes": 334630,
+      "sha256": "bc80461c454c4f38a226b859a9d429176f30cee13ae1494ff768d0ea94494942"
+    },
+    "capture-frames.ego.mjs": {
+      "bytes": 1121,
+      "sha256": "e334bb46e301175dfe7624ae98d835443da11258b720834a47a233d2f74c8f2d"
+    },
+    "coffee-install-training-guide.gif": {
+      "bytes": 2494412,
+      "sha256": "ae461f80cb4eec4512b635dca147b20c48b7d5dbc78ddb7976321849b1447c6e"
+    }
+  }
+}

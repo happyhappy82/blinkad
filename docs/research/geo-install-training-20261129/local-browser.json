@@ -1,0 +1,30 @@
+[
+  {
+    "width": 1280,
+    "documentWidth": 1265,
+    "figureWidth": 768,
+    "imageLoaded": true,
+    "buttonHeight": 44,
+    "source": "/media/insights/coffee-install-training-guide.png"
+  },
+  {
+    "width": 390,
+    "documentWidth": 390,
+    "figureWidth": 342,
+    "imageLoaded": true,
+    "buttonHeight": 44,
+    "source": "/media/insights/coffee-install-training-guide.png"
+  },
+  {
+    "width": 320,
+    "documentWidth": 320,
+    "figureWidth": 272,
+    "imageLoaded": true,
+    "buttonHeight": 44,
+    "source": "/media/insights/coffee-install-training-guide.png"
+  },
+  {
+    "pauseResume": true,
+    "reducedMotionPoster": true
+  }
+]
