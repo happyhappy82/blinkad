@@ -1,7 +1,7 @@
 {
   "topic": "T02",
   "version": 4,
-  "status": "hook_title_revised_draft_for_user_review",
+  "status": "replanned_for_user_review",
   "created_at": "2026-11-28T15:18:01.018260+09:00",
   "channel": "openads",
   "article_file": "T02-japan-repeat-openads-v4.md",
@@ -51,5 +51,13 @@
   "title_keyword": "외국인 관광객 마케팅",
   "title_keyword_checked_date": "2026-11-29",
   "title_keyword_evidence": "T02-title-autocomplete-20261129.json",
-  "humanize_output_note": "v2 body preserved; current numerical hook title and article are v4"
+  "humanize_output_note": "v2 body preserved; current numerical hook title and article are v4",
+  "active_plan": "T02-replan-20261129.md",
+  "plan_reading_copy": "/Users/mcbookpro/Documents/Claude Code/BLINKAD_JAPAN_MARKETING_REPLAN_20261129.md",
+  "plan_created_at": "2026-11-29T15:59:15.296073+09:00",
+  "plan_title": "외국인 관광객 마케팅, 일본인 관광객 17.4% 증가… 대행사는 뭘 해주나요?",
+  "previous_article_status": "superseded_direction_retained_as_history",
+  "new_article_written": false,
+  "planned_integration": "CP04 actual work and deliverable examples; no duplicate independent topic",
+  "plan_sha256": "0bf8b63a0eaf6f9d92f7ed27b0321a531d0f2fe0918b60fd456dcbfee5850276"
 }
