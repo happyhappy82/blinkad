@@ -1,0 +1,174 @@
+{
+  "checked_date": "2026-11-30",
+  "publication_date": "2026-11-25 16:00 KST",
+  "official_detail_url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?cbIdx=1127&bcIdx=311583&pageIndex=1&cateCont=spt01",
+  "official_detail_title": "2026년 10월 한국관광통계 공표",
+  "period_definition": "C:E columns = October 2026 vs October 2025; G:I = Jan-Oct cumulative",
+  "sheet": "한국어",
+  "header_cells": [
+    "A1",
+    "C3",
+    "G3",
+    "C4",
+    "D4",
+    "E4",
+    "G4",
+    "H4",
+    "I4"
+  ],
+  "metrics": [
+    {
+      "market": "전체",
+      "period": "2026-10 vs 2025-10",
+      "current": 2155791,
+      "previous": 1739020,
+      "yoy_pct_exact": 23.96585433175007,
+      "yoy_pct_rounded_1dp": 24.0,
+      "cells": {
+        "current": "C6",
+        "previous": "D6",
+        "growth": "E6"
+      }
+    },
+    {
+      "market": "중국",
+      "period": "2026-10 vs 2025-10",
+      "current": 592141,
+      "previous": 472477,
+      "yoy_pct_exact": 25.326947131818066,
+      "yoy_pct_rounded_1dp": 25.3,
+      "cells": {
+        "current": "C7",
+        "previous": "D7",
+        "growth": "E7"
+      }
+    },
+    {
+      "market": "일본",
+      "period": "2026-10 vs 2025-10",
+      "current": 385071,
+      "previous": 316776,
+      "yoy_pct_exact": 21.5593984392757,
+      "yoy_pct_rounded_1dp": 21.6,
+      "cells": {
+        "current": "C8",
+        "previous": "D8",
+        "growth": "E8"
+      }
+    },
+    {
+      "market": "대만",
+      "period": "2026-10 vs 2025-10",
+      "current": 196364,
+      "previous": 161049,
+      "yoy_pct_exact": 21.928108836441073,
+      "yoy_pct_rounded_1dp": 21.9,
+      "cells": {
+        "current": "C9",
+        "previous": "D9",
+        "growth": "E9"
+      }
+    }
+  ],
+  "japan_cumulative": {
+    "current": 3503886,
+    "previous": 2985299,
+    "yoy_pct_exact": 17.37135878181717,
+    "yoy_pct_rounded_1dp": 17.4,
+    "cells": "G8:I8"
+  },
+  "same_dataset_crosscheck": {
+    "workbook": "monthly-statistics-202610.xlsx",
+    "sheet": "성별 입국(10월)",
+    "range": "B6:E6",
+    "matched": true,
+    "independent_dataset": false
+  },
+  "source_workbooks": [
+    {
+      "file": "major-countries-202610.xlsx",
+      "url": "https://datalab.visitkorea.or.kr/common/board/Download.do?bcIdx=311583&cbIdx=1127&streFileNm=bcbae2cf-07e2-455a-9758-2d2bfbbf9884.xlsx",
+      "bytes": 38649,
+      "sha256": "a0b2eeb75d09a05fe25989f439d89e9675d269e13336202604f04a66899fa050",
+      "local_original": "/Users/mcbookpro/Documents/Claude Code/research/blinkad-october-trend-20261130/sources/major-countries-202610.xlsx"
+    },
+    {
+      "file": "monthly-statistics-202610.xlsx",
+      "url": "https://datalab.visitkorea.or.kr/common/board/Download.do?bcIdx=311583&cbIdx=1127&streFileNm=5116998b-6b59-4544-9c7b-379e23bcd40c.xlsx",
+      "bytes": 301477,
+      "sha256": "cfe559c46a8b29bacb8ac4b6601151b742ab536a57253138aefca0a4d53d236f",
+      "local_original": "/Users/mcbookpro/Documents/Claude Code/research/blinkad-october-trend-20261130/sources/monthly-statistics-202610.xlsx"
+    }
+  ],
+  "source_originals_unmodified": true,
+  "autocompletion": {
+    "url": "https://suggestqueries.google.com/complete/search?client=firefox&hl=ko&gl=kr&q=%EC%99%B8%EA%B5%AD%EC%9D%B8+%EB%A7%88%EC%BC%80%ED%8C%85",
+    "status": 200,
+    "checked_at": "2026-11-30T00:47:21.108500+09:00",
+    "raw": [
+      "외국인 마케팅",
+      [
+        "외국인 마케팅",
+        "외국인 마케팅 업체",
+        "외국인 마케팅 채용",
+        "외국인 마케팅 대행사",
+        "외국인 관광객 마케팅",
+        "외국인 환자 유치 마케팅",
+        "외국인 대상 마케팅",
+        "외국인 관광객 유치 마케팅",
+        "올리브영 외국인 마케팅",
+        "토스 외국인 마케팅"
+      ],
+      [],
+      {
+        "google:suggestsubtypes": [
+          [
+            512
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            8,
+            30
+          ],
+          [
+            5,
+            30
+          ],
+          [
+            5,
+            30
+          ]
+        ]
+      }
+    ],
+    "chosen_keyword_in_actual_suggestions": true
+  },
+  "limits": [
+    "방한 외래객 집계이며 관광 목적만으로 제한한 표가 아님",
+    "국가 전체 입국 실적이며 개별 매장 방문·소비나 특정 플랫폼 이용률을 뜻하지 않음",
+    "전년 같은 달 대비 증가율이며 전월 대비나 1~10월 누적 증감률과 구분",
+    "한국관광공사 두 첨부파일은 같은 원자료이므로 독립된 두 조사로 세지 않음"
+  ],
+  "no_spreadsheet_authored_or_modified": true,
+  "footnote_note": "사용한 일본 행에는 별도 조건 표시 없음. 표 끝 GCC 국가 설명은 일본 행에 적용하지 않음."
+}

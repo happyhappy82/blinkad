@@ -1,7 +1,7 @@
 {
   "topic": "T02",
   "version": 4,
-  "status": "replanned_for_user_review",
+  "status": "monthly_trend_plan_for_user_review",
   "created_at": "2026-11-28T15:18:01.018260+09:00",
   "channel": "openads",
   "article_file": "T02-japan-repeat-openads-v4.md",
@@ -52,12 +52,27 @@
   "title_keyword_checked_date": "2026-11-29",
   "title_keyword_evidence": "T02-title-autocomplete-20261129.json",
   "humanize_output_note": "v2 body preserved; current numerical hook title and article are v4",
-  "active_plan": "T02-replan-20261129.md",
-  "plan_reading_copy": "/Users/mcbookpro/Documents/Claude Code/BLINKAD_JAPAN_MARKETING_REPLAN_20261129.md",
-  "plan_created_at": "2026-11-29T15:59:15.296073+09:00",
-  "plan_title": "외국인 관광객 마케팅, 일본인 관광객 17.4% 증가… 대행사는 뭘 해주나요?",
+  "active_plan": "T02-monthly-trend-plan-20261130.md",
+  "plan_reading_copy": "/Users/mcbookpro/Documents/Claude Code/BLINKAD_OCTOBER_TOURISM_MARKETING_PLAN_20261130.md",
+  "plan_created_at": "2026-11-30T00:49:31.147505+09:00",
+  "plan_title": "2026년 10월 외국인 관광객 마케팅 트렌드, 일본인 방한객 21.6% 늘었다",
   "previous_article_status": "superseded_direction_retained_as_history",
   "new_article_written": false,
-  "planned_integration": "CP04 actual work and deliverable examples; no duplicate independent topic",
-  "plan_sha256": "0bf8b63a0eaf6f9d92f7ed27b0321a531d0f2fe0918b60fd456dcbfee5850276"
+  "planned_integration": "monthly trend commentary; prior CP04 integration withdrawn",
+  "plan_sha256": "8c8d50d81cb1009e72019bed7afdb928a32d72a7c149d5a51be21015f515b456",
+  "plan_history": [
+    {
+      "file": "T02-replan-20261129.md",
+      "title": "외국인 관광객 마케팅, 일본인 관광객 17.4% 증가… 대행사는 뭘 해주나요?",
+      "sha256": "0bf8b63a0eaf6f9d92f7ed27b0321a531d0f2fe0918b60fd456dcbfee5850276",
+      "created_at": "2026-11-29T15:59:15.296073+09:00",
+      "commit": "694cd80",
+      "direction": "agency work and deliverables; superseded by user monthly-trend direction"
+    }
+  ],
+  "plan_data_month": "2026-10",
+  "plan_primary_statistics_published_at": "2026-11-25 16:00 KST",
+  "plan_japan_monthly_yoy_pct": 21.6,
+  "series_format": "monthly trend as editorial format only; no recurring automation",
+  "new_article_file": null
 }
