@@ -1,6 +1,9 @@
+import { Fragment } from 'react'
 import BlogInquiryGapFigure from './BlogInquiryGapFigure'
 import BlogLanguageSwitchFigure from './BlogLanguageSwitchFigure'
 import BlogClinicNavigationFigure from './BlogClinicNavigationFigure'
+import BlogGeoCoffeePhoto from './BlogGeoCoffeePhoto'
+import BlogGeoInstallationFigure from './BlogGeoInstallationFigure'
 
 const MEDIA_INSERTIONS = [
   {
@@ -18,6 +21,16 @@ const MEDIA_INSERTIONS = [
     after: '<p>제작사에는 페이지별 목적, 들어갈 항목, 병원 측 확인 담당자를 정리한 구성표를 요청하세요. 주요 안내는 각각 공유할 수 있는 고유 주소를 두고, 첫 화면을 거치지 않고 해당 주소로 들어와도 병원명과 안내 주제를 알 수 있게 구성합니다.</p>',
     Figure: BlogClinicNavigationFigure,
   },
+  {
+    postId: 'geo-marketing-brand-description',
+    after: '<h2>소개가 달라지면 고객이 기대하는 것도 달라집니다</h2>',
+    Figure: BlogGeoCoffeePhoto,
+  },
+  {
+    postId: 'geo-marketing-brand-description',
+    after: '<p>설치와 교육이 강점이라면 홈페이지에서도 그 내용을 읽을 수 있어야 합니다. ‘처음부터 끝까지 책임지는 전문 업체’라는 문장만으로는 고객이 어떤 도움을 받는지 알기 어렵습니다.</p>',
+    Figure: BlogGeoInstallationFigure,
+  },
 ]
 
 interface Props {
@@ -27,21 +40,28 @@ interface Props {
 }
 
 export default function BlogContentWithMedia({ postId, html, className }: Props) {
-  const insertion = MEDIA_INSERTIONS.find(item => item.postId === postId)
-  const markerPosition = insertion ? html.indexOf(insertion.after) : -1
+  const insertions = MEDIA_INSERTIONS
+    .filter(item => item.postId === postId)
+    .map(item => ({ ...item, markerPosition: html.indexOf(item.after) }))
+    .filter(item => item.markerPosition >= 0)
+    .map(item => ({ ...item, splitAt: item.markerPosition + item.after.length }))
+    .sort((a, b) => a.splitAt - b.splitAt)
 
-  if (!insertion || markerPosition < 0) {
+  if (insertions.length === 0) {
     return <div className={className} dangerouslySetInnerHTML={{ __html: html }} />
   }
 
-  const splitAt = markerPosition + insertion.after.length
-  const Figure = insertion.Figure
-
   return (
     <>
-      <div className={className} dangerouslySetInnerHTML={{ __html: html.slice(0, splitAt) }} />
-      <Figure />
-      <div className={className} dangerouslySetInnerHTML={{ __html: html.slice(splitAt) }} />
+      {insertions.map(({ Figure, splitAt }, index) => (
+        <Fragment key={splitAt}>
+          <div className={className} dangerouslySetInnerHTML={{
+            __html: html.slice(index === 0 ? 0 : insertions[index - 1].splitAt, splitAt),
+          }} />
+          <Figure />
+        </Fragment>
+      ))}
+      <div className={className} dangerouslySetInnerHTML={{ __html: html.slice(insertions[insertions.length - 1].splitAt) }} />
     </>
   )
 }
