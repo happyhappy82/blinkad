@@ -1,0 +1,25 @@
+{
+  "selected_title": "외국인 관광객 마케팅, 일본인 관광객 73.2%는 한국이 처음이 아닙니다",
+  "checked_date": "2026-11-29",
+  "title_characters": 40,
+  "request": "수치 포함·유튜브 제목처럼 후킹 문구로 수정",
+  "keyword": "외국인 관광객 마케팅",
+  "keyword_evidence": "T02-title-autocomplete-20261129.json",
+  "numerical_fact": {
+    "value_pct": 73.2,
+    "meaning": "2026년 3분기 조사 일본 국적 여행객의 한국 재방문율",
+    "provisional": true,
+    "source": "https://know.tour.go.kr/stat/fReportsOfForeignerDisDetail19Re.do?seq=100538",
+    "source_reference": "인쇄5쪽/PDF11쪽"
+  },
+  "hook": "73.2%와 한국이 처음이 아니라는 표현으로 재방문이라는 통계를 쉽게 전달",
+  "claim_limits": [
+    "해당 매장 재방문율 아님",
+    "일본인 전체의 한국 방문 경험 비율 아님",
+    "여행 능숙도·한국어 능력·취향을 단정하지 않음",
+    "재방문 이유나 매장 마케팅 성과를 설명한다고 약속하지 않음"
+  ],
+  "scope": "제목행만 변경, 이후 본문 바이트 동일",
+  "published": false,
+  "scheduled": false
+}
