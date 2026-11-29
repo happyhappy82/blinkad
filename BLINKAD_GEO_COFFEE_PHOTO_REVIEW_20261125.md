@@ -12,3 +12,7 @@
 - 최초내보내기검증에서GTM DNSprefetch잔존을발견해제거후통과. 시스템Python에bs4가없어기존AnacondaPython을사용했고설치하지않았다. 외부HTTPS사진파일SHA동일확인. PC1280·모바일390/320 가로넘침없음·사진원본로드/본문위치·44px이상고정메뉴·사진이동·뒤로/목록fallback확인,스크린샷저장. 실제휴대폰5G/검색·문의성과미측정.
 
 소스 https://unsplash.com/photos/espresso-machine-and-grinder-in-cafe-RuJWgkv0Shg / https://unsplash.com/license . 원본과출처/검증은 docs/research/geo-photo-20261125/,내보내기 scripts/export-geo-photo-preview.py. 기존18952서버/터널재사용·사진대안검토경로만추가,원래GIF검토주소/파일유지. 생성/API/크레딧0·공식본문/main수정/운영배포0. 사진대안제작/공유까지완료이며최종선택/공식적용은형님별도지시범위다.
+
+## 2026-11-29 공식 반영 여부 재확인
+
+형님 사진/GIF 추가 여부 질문으로 공식 URL을 캐시 재검증 요청으로 읽었다. H1과article1개를 확인했고article내미디어0·figure0이었다. 따라서 현재 공식GEO글에는 해당사진/GIF가아직반영되지않았다. 사진은제목아래검토본까지완료,기존4.8초GIF는제작물보존,새4.5초설치교육안내GIF는기획만있는상태를구분한다. 현재로컬사진/기존GIF출력폴더존재확인. 예전임시HTTPS검토주소작동은이번에재확인하지않아새공유링크로안내하지않는다. 확인만수행·본문수정/생성/배포0. 증거 docs/research/geo-photo-20261125/production-status-20261129.json.
