@@ -4,6 +4,7 @@ import BlogLanguageSwitchFigure from './BlogLanguageSwitchFigure'
 import BlogClinicNavigationFigure from './BlogClinicNavigationFigure'
 import BlogGeoCoffeePhoto from './BlogGeoCoffeePhoto'
 import BlogGeoInstallationFigure from './BlogGeoInstallationFigure'
+import BlogCafeTravelerFigure from './BlogCafeTravelerFigure'
 
 const MEDIA_INSERTIONS = [
   {
@@ -30,6 +31,11 @@ const MEDIA_INSERTIONS = [
     postId: 'geo-marketing-brand-description',
     after: '<p>설치와 교육이 강점이라면 홈페이지에서도 그 내용을 읽을 수 있어야 합니다. ‘처음부터 끝까지 책임지는 전문 업체’라는 문장만으로는 고객이 어떤 도움을 받는지 알기 어렵습니다.</p>',
     Figure: BlogGeoInstallationFigure,
+  },
+  {
+    postId: 'how-foreign-tourists-find-and-visit-korean-cafes',
+    after: '<p>여행 전에는 검색, 소셜 콘텐츠와 여행 정보를 통해 후보를 발견하고, 현장에서는 지도에서 가까운 카페를 다시 찾을 수 있습니다. 관심을 만든 채널과 마지막 길찾기가 발생하는 채널이 다를 수 있다는 뜻입니다.</p>',
+    Figure: BlogCafeTravelerFigure,
   },
 ]
 
