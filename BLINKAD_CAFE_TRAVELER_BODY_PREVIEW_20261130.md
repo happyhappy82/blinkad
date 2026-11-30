@@ -1,5 +1,7 @@
 # 카페 글 여행자 GIF 본문 로컬 검토 — 2026-11-30
 
+**2026-11-30 최신 완료:** 형님 배포지시로 main d18c031·Vercel 운영 배포 및 실제 글 확인 완료. 공식 https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes · BLINKAD_CAFE_TRAVELER_DEPLOYED_20261130.md가 최신이며 아래 미배포 상태는 이전 이력이다.
+
 형님이 정면 여행자 GIF를 승인하고 ‘글 본문에 넣어서 로컬로 보여달라’고 지시했다. 3번 글 **외국인 관광객은 어떤 카페를 저장하고 방문할까? 카페 마케팅 방법**의 첫H2 ‘외국인 관광객은 카페를 어디에서 발견할까?’ 바로 다음 첫 설명 문단 뒤에 승인된 GIF1개를 반영했다.
 
 본문 검토: https://fans-explicit-perhaps-subtle.trycloudflare.com/blog/how-foreign-tourists-find-and-visit-korean-cafes/

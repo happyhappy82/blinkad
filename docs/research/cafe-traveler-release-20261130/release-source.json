@@ -1,0 +1,24 @@
+{
+  "date_kst": "2026-11-30",
+  "release_commit": "d18c031f42a3c2f82dcf05010654d94d83b30166",
+  "reviewed_commit": "1f6e355",
+  "base": "ecdddd2",
+  "files": {
+    "components/BlogCafeTravelerFigure.tsx": {
+      "bytes": 2230,
+      "sha256": "0852728651e9c31ec3a8e27c6777159701a5ad8b513cf78ef2931fbbd243074c"
+    },
+    "components/BlogContentWithMedia.tsx": {
+      "bytes": 3584,
+      "sha256": "11567c60f6d2596c9e099424750ebf5b4f7ad27183eb206ad32433b96c8e225e"
+    },
+    "public/media/insights/cafe-traveler-front.gif": {
+      "bytes": 3867984,
+      "sha256": "81e1b7a99362f493a6a70cf7fbd4a291ef287e33ad918831e8c7b5e7b3853c76"
+    },
+    "public/media/insights/cafe-traveler-front.jpg": {
+      "bytes": 127481,
+      "sha256": "8198d177ca4f1936b7195689e767b0e5291f5553d0b5c29a03dccd179ed08d4a"
+    }
+  }
+}

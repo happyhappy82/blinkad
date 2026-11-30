@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "static_pages": [
+    "689/689"
+  ],
+  "types_and_lint": "passed",
+  "warnings": [
+    "Existing post-score warnings",
+    "Existing ERP libheif dynamic-require warning",
+    "Existing Browserslist database warning"
+  ]
+}

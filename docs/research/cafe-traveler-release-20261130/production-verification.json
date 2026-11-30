@@ -1,0 +1,20 @@
+{
+  "source": "https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes",
+  "figure_count": 1,
+  "position_after_first_h2_first_paragraph": true,
+  "next_paragraph_preserved": true,
+  "article_text_equal": true,
+  "title_equal": true,
+  "canonical_equal": true,
+  "assets": {
+    "cafe-traveler-front.gif": {
+      "bytes": 3867984,
+      "sha256": "81e1b7a99362f493a6a70cf7fbd4a291ef287e33ad918831e8c7b5e7b3853c76"
+    },
+    "cafe-traveler-front.jpg": {
+      "bytes": 127481,
+      "sha256": "8198d177ca4f1936b7195689e767b0e5291f5553d0b5c29a03dccd179ed08d4a"
+    }
+  },
+  "asset_http_bytes_equal": true
+}

@@ -1,0 +1,23 @@
+{
+  "id": "dpl_CgdG3nWrS7LnFQvTHbrtbvBm6cWu",
+  "name": "blinkad",
+  "url": "blinkad-i7qmrhfxv-aijeonginsight-1976s-projects.vercel.app",
+  "target": "production",
+  "readyState": "READY",
+  "createdAt": 1796015704739,
+  "aliases": [
+    "www.blinkad.kr",
+    "blog.blinkad.kr",
+    "blinkad.vercel.app",
+    "blinkad.kr",
+    "blinkad-aijeonginsight-1976s-projects.vercel.app",
+    "blinkad-git-main-aijeonginsight-1976s-projects.vercel.app"
+  ],
+  "git_branch": "main",
+  "git_commit": "d18c031f42a3c2f82dcf05010654d94d83b30166",
+  "build_log_evidence": [
+    "2026-11-30T05:15:05.568Z  Cloning github.com/happyhappy82/blinkad (Branch: main, Commit: d18c031)",
+    "2026-11-30T05:15:58.168Z  \u2713 Generating static pages (689/689)",
+    "2026-11-30T05:16:01.195Z  Build Completed in /vercel/output [52s]"
+  ]
+}

@@ -1,5 +1,7 @@
 # 인사이트 GIF 다음 적용 목록 — 2026-11-25
 
+**2026-11-30 3번 공식 완료:** 승인 여행자 GIF를 카페 글 본문 첫H2 설명 뒤에 반영, main d18c031·Vercel READY/공식 HTTP·원본매체·브라우저 동작 확인 완료. https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes . 이전 로컬검토/미배포 표기는 당시 이력이다. 4번은 미착수.
+
 **2026-11-30 3번 본문 반영:** 형님 지시로 휴대폰 화면을 숨긴 여행자 정면 장면으로 변경. 약4.3초 GIF 제작 후 본문 로컬/외부HTTPS 검토 반영 완료, 제작10·본문추가0크레딧·공식배포전. https://fans-explicit-perhaps-subtle.trycloudflare.com/ · BLINKAD_CAFE_TRAVELER_GIF_20261130.md 참조. 아래 종전3번 미제작/화면시연안은 이 상태로 대체된다.
 
 **2026-11-29 현재 상태:** 1번 페슈GIF 공식 적용 완료 유지. **2번 GEO는 첫H2아래 커피머신 사진 + 두번째절 첫문단뒤 새 설치·교육 안내4.5초GIF를 공식 적용·main ecdddd2 배포/검증 완료.** BLINKAD_GEO_MEDIA_DEPLOYED_20261129.md 참조. 3·4번은 미제작 후보로 유지한다. 아래11/25 미완료 표기는 당시 이력이며 이 최신 상태로 대체된다.
@@ -18,7 +20,7 @@
 |---|---|---|---|
 | 1 | [병원 소개·의료진·진료 안내를 검색 가능한 페이지로 구성하는 법](https://www.blinkad.kr/blog/hospital-website-content-structure) | 페슈 GIF 공식 적용·main2570fbf 배포 완료 | 메인에서 전체 시술 메뉴를 선택하고 진료 목록을 확인하는4초 실제 화면 편집본. 11/29 기존figure1개 유지 확인. |
 | 2 | [GEO 마케팅, AI가 설명하는 브랜드 이미지까지 살펴봐야 합니다](https://www.blinkad.kr/blog/geo-marketing-brand-description) | 사진+새4.5초GIF 공식 적용·main ecdddd2 배포 완료 | 첫H2아래 커피머신 사진·두번째절 첫문단뒤 설치·교육 메뉴 클릭→현장설치/초기설정·기본조작/세척 안내. 가상 업체 화면 예시, 옛 추상GIF 미사용. |
-| 3 | [외국인 관광객은 어떤 카페를 저장하고 방문할까? 카페 마케팅 방법](https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes) | 여행자 GIF 본문 로컬 검토 반영 완료·공식 배포 전 | 휴대폰 화면을 숨긴 여행자 정면 약4.3초 장면. 첫H2 설명 문단 바로 뒤 배치, 코드1f6e355. |
+| 3 | [외국인 관광객은 어떤 카페를 저장하고 방문할까? 카페 마케팅 방법](https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes) | 여행자 GIF 공식 반영·main d18c031 배포/확인 완료 | 휴대폰화면 숨김·정면 약4.3초 장면. 첫H2 첫 설명 문단 뒤. |
 | 4 | [홈페이지 SEO, 우리를 모르는 신규 고객의 검색어는 어떻게 고를까요?](https://www.blinkad.kr/blog/homepage-seo-new-customer-keywords) | 새 GIF 미제작·후보 | A피부과 / 기미 치료 피부과 / 강남 기미 피부과를 검색 의도에 맞춰 비교. 가상 예시이며 검색량·실순위로 표시하지 않는다. |
 
 추천 순서의1은 기존 페슈 검토본을 마무리하는 일이고, 새 제작 후보는2~4의3편이다. 순서는 본문과 장면의 적합성 및 진행 중 검토본을 기준으로 한 편집 의견이며 성과/검색량 순위가 아니다. 사용자 최종 제작 순서·방식·예산은 미확정이다. 기존 Screen Studio 스타일 개선 제안도 실행 전이다.
