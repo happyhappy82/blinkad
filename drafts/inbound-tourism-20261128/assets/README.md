@@ -20,4 +20,3 @@ Lighting/mood: soft daylight with gentle warm light indoors, calm and welcoming.
 Text: no added titles, subtitles, labels, or visible legible menu text.
 Constraints: entirely fictional people and fictional unbranded store; no recognizable real business, logos, watermarks, flags, stereotypical national costumes, passports, exaggerated crowds, or claims of an actual client result. A separate HTML caption will identify this as an AI-created example.
 ```
-
