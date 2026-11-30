@@ -6,7 +6,6 @@ import type { SiteLanguage } from '@/lib/site-languages'
 const copy = {
   ko: {
     query: '강남 기미 피부과',
-    caption: '모바일 Google 지도에서 검색어를 입력하고 주변 결과를 살펴보는 예시입니다.',
     video: '60fps 영상 보기',
     gif: 'GIF 보기',
     pause: '움직임 멈추기',
@@ -14,7 +13,6 @@ const copy = {
   },
   en: {
     query: 'melasma dermatologist Gangnam',
-    caption: 'An example of entering a search term and looking through nearby results on Google Maps on mobile.',
     video: 'View 60 fps video',
     gif: 'View GIF',
     pause: 'Pause animation',
@@ -22,7 +20,6 @@ const copy = {
   },
   ja: {
     query: '江南 肝斑 皮膚科',
-    caption: 'スマートフォンのGoogleマップで検索語句を入力し、周辺の検索結果を確認する例です。',
     video: '60fpsの動画を見る',
     gif: 'GIFを見る',
     pause: '動きを止める',
@@ -30,7 +27,6 @@ const copy = {
   },
   zh: {
     query: '江南 黄褐斑 皮肤科',
-    caption: '这是在手机上的 Google 地图输入关键词并浏览附近搜索结果的示例。',
     video: '查看 60 fps 视频',
     gif: '查看 GIF',
     pause: '暂停动图',
@@ -86,7 +82,7 @@ export default function BlogMapsKeywordFigure({ language }: { language: SiteLang
         )}
       </div>
       <figcaption className="mx-auto mt-3 max-w-[360px] text-center text-sm leading-relaxed text-gray-400">
-        <p>{labels.caption}</p>
+        <p>{labels.query}</p>
         <button
           type="button"
           hidden={showVideo}
