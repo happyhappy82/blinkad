@@ -14,7 +14,7 @@
 <a href="assets/japan-october-comparison-v1.png" target="_blank" rel="noopener noreferrer" aria-label="일본인 방한객 통계표 크게 보기">
 <img src="assets/japan-october-comparison-v1.png" width="1800" height="1476" alt="일본인 방한객 비교 통계표. 2025년 10월 316,776명, 2026년 10월 385,071명. 전년 동월보다 68,295명, 21.6% 증가." loading="lazy">
 </a>
-<figcaption>한국관광공사 2026년 10월 한국관광통계 기준. 전년 같은 달과 비교한 수치입니다. 방한 외래객 집계로, 관광 목적 입국자만 따로 센 수치는 아닙니다.</figcaption>
+<figcaption>일본인 방한객 전년 동월 비교 (출처: 한국관광공사)</figcaption>
 </figure>
 
 외국인 관광객 마케팅을 검토할 때 국가별 방문 규모와 증감은 우선 살펴볼 자료입니다. 어떤 시장이 커지고 있는지 알아야, 매장에서 먼저 검토할 고객과 언어도 정할 수 있기 때문입니다.
@@ -40,7 +40,7 @@
 <a href="assets/japanese-visitors-restaurant-example-v1.png" target="_blank" rel="noopener noreferrer" aria-label="관광객 매장 방문 예시 이미지 크게 보기">
 <img src="assets/japanese-visitors-restaurant-example-v1.png" width="1536" height="1024" alt="일본인 관광객의 한국 식당 방문을 가정해 만든 이미지. 여행객 두 명이 매장 앞에서 메뉴를 살펴보고 업주가 안내하는 장면." loading="lazy">
 </a>
-<figcaption><span class="visual-label">AI 생성 이미지</span>일본인 관광객의 한국 매장 방문을 가정한 예시입니다.</figcaption>
+<figcaption>일본인 관광객의 한국 매장 방문 (AI 생성 이미지)</figcaption>
 </figure>
 
 ## 우리 매장에서도 일본인 고객을 먼저 검토해도 될까요?

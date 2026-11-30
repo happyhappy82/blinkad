@@ -1,0 +1,17 @@
+{
+  "updated_at": "2026-11-30T23:32:18.881828+09:00",
+  "scope": "two figure captions only",
+  "captions": {
+    "statistics": "일본인 방한객 전년 동월 비교 (출처: 한국관광공사)",
+    "visit_example": "일본인 관광객의 한국 매장 방문 (AI 생성 이미지)"
+  },
+  "change_count": 2,
+  "previous_sha256": "7a9174d6500c69d2fc542ced1885185ac800b90a456051ced6e2dccd757ed161",
+  "current_sha256": "c27039b965c412e0291abc23ad668e2e1e751c3ec57884c349c87e4c6be2183b",
+  "existing_title_prose_statistics_and_png_files_unchanged": true,
+  "ai_badge_removed": true,
+  "ai_disclosure_preserved_in_parentheses": true,
+  "definition_preserved_in_final_source_note": true,
+  "published": false,
+  "scheduled": false
+}
