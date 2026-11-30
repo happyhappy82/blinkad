@@ -1,0 +1,21 @@
+{
+  "url": "http://127.0.0.1:18965/article.html",
+  "width": 1280,
+  "overflow": false,
+  "title": "2026년 10월 외국인 관광객 마케팅 트렌드, 일본인 방한객 21.6% 늘었다",
+  "robots": "noindex,nofollow",
+  "buttons": [
+    {
+      "label": "뒤로가기",
+      "width": 345,
+      "height": 46,
+      "href": "http://127.0.0.1:18965/index.html#october-2026"
+    },
+    {
+      "label": "전체 원고",
+      "width": 345,
+      "height": 46,
+      "href": "http://127.0.0.1:18965/index.html#october-2026"
+    }
+  ]
+}

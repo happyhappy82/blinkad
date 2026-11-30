@@ -1,0 +1,18 @@
+{
+  "width": 390,
+  "overflow": false,
+  "tableWidth": 322,
+  "tableScrollWidth": 550,
+  "buttons": [
+    {
+      "label": "뒤로가기",
+      "width": 178,
+      "height": 46
+    },
+    {
+      "label": "전체 원고",
+      "width": 178,
+      "height": 46
+    }
+  ]
+}
