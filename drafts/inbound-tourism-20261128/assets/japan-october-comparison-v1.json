@@ -1,0 +1,19 @@
+{
+  "previous_period": "2025-10",
+  "current_period": "2026-10",
+  "previous": 316776,
+  "current": 385071,
+  "increase": 68295,
+  "yoy_pct": 21.6,
+  "unit": "people",
+  "source": "한국관광공사, 2026년 10월 한국관광통계 공표",
+  "source_url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?cbIdx=1127&bcIdx=311583&pageIndex=1&cateCont=spt01",
+  "source_published": "2026-11-25",
+  "source_checked": "2026-11-30",
+  "workbook": "major-countries-202610.xlsx",
+  "sheet": "한국어",
+  "cells": "C8:E8",
+  "original_sha256": "a0b2eeb75d09a05fe25989f439d89e9675d269e13336202604f04a66899fa050",
+  "definition": "방한 외래객 집계이며 관광 목적 입국자만 따로 센 수치는 아님",
+  "comparison": "전년 동월 대비, 누적 또는 전월 대비가 아님"
+}

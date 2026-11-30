@@ -1,0 +1,227 @@
+{
+  "checked_at": "2026-11-30T23:26:39.756880+09:00",
+  "article": "T02-october-trend-openads-v2.md",
+  "article_sha256": "7a9174d6500c69d2fc542ced1885185ac800b90a456051ced6e2dccd757ed161",
+  "previous_prose_and_title_unchanged": true,
+  "previous_article": "T02-october-trend-openads-v1.md",
+  "visual_count": 2,
+  "source_data_match": true,
+  "original_workbooks_unchanged": true,
+  "chart_axis_baseline": 0,
+  "statistics_data": {
+    "previous_period": "2025-10",
+    "current_period": "2026-10",
+    "previous": 316776,
+    "current": 385071,
+    "increase": 68295,
+    "yoy_pct": 21.6,
+    "unit": "people",
+    "source": "한국관광공사, 2026년 10월 한국관광통계 공표",
+    "source_url": "https://datalab.visitkorea.or.kr/site/portal/ex/bbs/View.do?cbIdx=1127&bcIdx=311583&pageIndex=1&cateCont=spt01",
+    "source_published": "2026-11-25",
+    "source_checked": "2026-11-30",
+    "workbook": "major-countries-202610.xlsx",
+    "sheet": "한국어",
+    "cells": "C8:E8",
+    "original_sha256": "a0b2eeb75d09a05fe25989f439d89e9675d269e13336202604f04a66899fa050",
+    "definition": "방한 외래객 집계이며 관광 목적 입국자만 따로 센 수치는 아님",
+    "comparison": "전년 동월 대비, 누적 또는 전월 대비가 아님"
+  },
+  "photo": {
+    "mode": "built-in image_gen",
+    "type": "fictional_visit_example",
+    "prompt": "assets/README.md",
+    "original_generated_file": "/Users/mcbookpro/.codex/generated_images/01a1e2c6-415e-7b63-b617-906169cae9a7/exec-01b61e6e-dd21-4b46-b52f-c187b7f9e25d.png",
+    "caption_discloses_ai": true,
+    "not_actual_client_result": true
+  },
+  "assets": [
+    {
+      "file": "assets/japan-october-comparison-v1.png",
+      "bytes": 121617,
+      "sha256": "bd9363548cc5ac61d78dc8262cf21eed33dfb649050dbe56769f5a8b35505875",
+      "role": "official_statistics_table_and_chart"
+    },
+    {
+      "file": "assets/japanese-visitors-restaurant-example-v1.png",
+      "bytes": 2596837,
+      "sha256": "aae7a56f9b5393f5f42bcbde9b3ee6a88cdd107be4e5d1d98ba130d22e7522dd",
+      "role": "ai_generated_fictional_visit_example"
+    }
+  ],
+  "https_checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 5943,
+      "sha256": "4adc02dcb8fbc6bb830b61b65719619c52676bf0ca096e2b922356e35f89d4af",
+      "matches_local": true,
+      "tls_verified": true
+    },
+    {
+      "path": "article.html",
+      "status": 200,
+      "bytes": 15673,
+      "sha256": "1d73cba1c725faa4ab57a5830532677084b02b2ba9e8f6f292568ea7b3b98589",
+      "matches_local": true,
+      "tls_verified": true
+    },
+    {
+      "path": "assets/japan-october-comparison-v1.png",
+      "status": 200,
+      "bytes": 121617,
+      "sha256": "bd9363548cc5ac61d78dc8262cf21eed33dfb649050dbe56769f5a8b35505875",
+      "matches_local": true,
+      "tls_verified": true
+    },
+    {
+      "path": "assets/japanese-visitors-restaurant-example-v1.png",
+      "status": 200,
+      "bytes": 2596837,
+      "sha256": "aae7a56f9b5393f5f42bcbde9b3ee6a88cdd107be4e5d1d98ba130d22e7522dd",
+      "matches_local": true,
+      "tls_verified": true
+    }
+  ],
+  "browser_layout": {
+    "mobile390": {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "figures": [
+        {
+          "id": "japan-statistics",
+          "caption": "한국관광공사 2026년 10월 한국관광통계 기준. 전년 같은 달과 비교한 수치입니다. 방한 외래객 집계로, 관광 목적 입국자만 따로 센 수치는 아닙니다.",
+          "width": 324,
+          "height": 266.0390625,
+          "naturalWidth": 1800,
+          "naturalHeight": 1476,
+          "complete": true
+        },
+        {
+          "id": "tourist-visit-example",
+          "caption": "AI 생성 이미지일본인 관광객의 한국 매장 방문을 가정한 예시입니다.",
+          "width": 324,
+          "height": 216.6640625,
+          "naturalWidth": 1536,
+          "naturalHeight": 1024,
+          "complete": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "뒤로가기",
+          "height": 46,
+          "width": 178,
+          "href": "http://127.0.0.1:18965/index.html#october-2026"
+        },
+        {
+          "label": "전체 원고",
+          "height": 46,
+          "width": 178,
+          "href": "http://127.0.0.1:18965/index.html#october-2026"
+        }
+      ]
+    },
+    "mobile320": {
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "figures": [
+        {
+          "id": "japan-statistics",
+          "caption": "한국관광공사 2026년 10월 한국관광통계 기준. 전년 같은 달과 비교한 수치입니다. 방한 외래객 집계로, 관광 목적 입국자만 따로 센 수치는 아닙니다.",
+          "width": 254,
+          "height": 208.6328125,
+          "naturalWidth": 1800,
+          "naturalHeight": 1476,
+          "complete": true
+        },
+        {
+          "id": "tourist-visit-example",
+          "caption": "AI 생성 이미지일본인 관광객의 한국 매장 방문을 가정한 예시입니다.",
+          "width": 254,
+          "height": 170,
+          "naturalWidth": 1536,
+          "naturalHeight": 1024,
+          "complete": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "뒤로가기",
+          "height": 46,
+          "width": 143,
+          "href": "http://127.0.0.1:18965/index.html#october-2026"
+        },
+        {
+          "label": "전체 원고",
+          "height": 46,
+          "width": 143,
+          "href": "http://127.0.0.1:18965/index.html#october-2026"
+        }
+      ]
+    },
+    "desktop": {
+      "width": 1280,
+      "height": 900,
+      "overflow": false,
+      "figures": [
+        {
+          "id": "japan-statistics",
+          "caption": "한국관광공사 2026년 10월 한국관광통계 기준. 전년 같은 달과 비교한 수치입니다. 방한 외래객 집계로, 관광 목적 입국자만 따로 센 수치는 아닙니다.",
+          "width": 762,
+          "height": 625.1953125,
+          "naturalWidth": 1800,
+          "naturalHeight": 1476,
+          "complete": true
+        },
+        {
+          "id": "tourist-visit-example",
+          "caption": "AI 생성 이미지일본인 관광객의 한국 매장 방문을 가정한 예시입니다.",
+          "width": 762,
+          "height": 508.6640625,
+          "naturalWidth": 1536,
+          "naturalHeight": 1024,
+          "complete": true
+        }
+      ],
+      "buttons": [
+        {
+          "label": "뒤로가기",
+          "height": 46,
+          "width": 345,
+          "href": "http://127.0.0.1:18965/index.html#october-2026"
+        },
+        {
+          "label": "전체 원고",
+          "height": 46,
+          "width": 345,
+          "href": "http://127.0.0.1:18965/index.html#october-2026"
+        }
+      ]
+    },
+    "bottom": {
+      "lastBottom": 586.125,
+      "dockTop": 673
+    },
+    "actual_phone_5g_tested": false
+  },
+  "artifact_visual_review": [
+    "Generated restaurant image inspected in tool output",
+    "Statistics PNG inspected with view_image: labels, two counts, increase, source, baseline and no clipping confirmed"
+  ],
+  "browser_limits": [
+    "Page.captureScreenshot timed out; one retry also timed out, so no new browser screenshot is claimed",
+    "One mouse navigation check also timed out; direct Page.goto recovered within the existing space",
+    "Navigation link destinations preserved; original non-image preview navigation was verified previously"
+  ],
+  "external_result_open": "https://sciences-assists-factor-impressed.trycloudflare.com/article.html?review=visuals1#japan-statistics",
+  "taskspace": 189,
+  "kept_page": "p1",
+  "actual_phone_5g_tested": false,
+  "published": false,
+  "scheduled": false,
+  "platform_draft_saved": false,
+  "thumbnail_created": false
+}

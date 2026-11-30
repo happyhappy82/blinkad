@@ -59,3 +59,14 @@
 검토 URL: https://sciences-assists-factor-impressed.trycloudflare.com/article.html
 
 재생성: `preview/build_preview.py` → 현재 검토 자료만 내보낸다. 원고·manifest·검토 JSON·proof는 이 폴더, 루트 읽기 사본은 `BLINKAD_OCTOBER_TOURISM_MARKETING_DRAFT_20261130.md`. 오픈애즈용 검토 초안 1편 완료. 플랫폼 저장·예약·발행·네이버판·썸네일·기존 승인글 변경은 0건. 다음은 형님 초안 검토다.
+
+
+## 본문 시각 자료 2개 · 2026-11-30
+
+형님 요청으로 일본인 방한객 비교 통계표·그래프 PNG와 관광객의 매장 방문 예시 PNG를 만들어 월간 v2(전체 이력 v6)에 추가했다. 통계 첫 설명 문단 뒤와 국가별 비교 절 끝에 각각 배치했다. v1 제목과 본문 문장은 그림 블록을 제거한 뒤 바이트 단위 일치를 확인했다. 원본은 보존한다.
+
+통계는 공식 원본과 대조된 2025년 10월 316,776명·2026년 10월 385,071명·증가 68,295명·전년 동월 대비 21.6%를 Matplotlib로 렌더링했다. 막대 기준은 0이다. 사진은 내장 image_gen 1건으로 만든 가상 식당 방문 장면이며 AI 생성 캡션을 붙였다. 실제 고객·매장·방문 성과로 제시하지 않는다. 원본 PNG·통계 JSON·생성 프롬프트는 assets/, 재생성은 preview/build_statistics.py.
+
+기존 서버18965·HTTPS 주소를 유지하고 현재 원고가 참조하는 PNG 2개만 공유에 추가했다. 목록·본문·PNG2개 외부 TLS HTTP200·로컬 바이트 일치. 브라우저에서 이미지2개 로드·320/390/1280px 가로 넘침 없음·하단 이동46px·마지막 주석 가림 없음을 확인했다. 캡처 API가 두 번 시간 초과돼 새 브라우저 캡처를 확보했다고 표시하지 않는다. 원본 이미지 육안 검토와 실제 DOM/로딩 검증을 구분했다. 포인터 이동 확인도 시간 초과였으나 기존 작업공간에서 직접 URL 이동으로 복구했고, 외부 통계 이미지 위치를 열어두었다. 실제 휴대폰5G 미측정.
+
+현재 검토: https://sciences-assists-factor-impressed.trycloudflare.com/article.html?review=visuals1#japan-statistics . 초안 시각 자료 반영 완료·형님 검토 대기. 공식 발행·플랫폼 저장·예약·네이버판·썸네일·기존 승인글 변경0.

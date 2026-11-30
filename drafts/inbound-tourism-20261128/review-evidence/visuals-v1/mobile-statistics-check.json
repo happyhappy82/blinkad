@@ -1,0 +1,25 @@
+{
+  "width": 390,
+  "height": 844,
+  "overflow": false,
+  "figure": {
+    "x": 33,
+    "y": 23.90625,
+    "width": 324,
+    "height": 368.984375,
+    "top": 23.90625,
+    "right": 357,
+    "bottom": 392.890625,
+    "left": 33
+  },
+  "image": {
+    "x": 33,
+    "y": 30.90625,
+    "width": 324,
+    "height": 266.0390625,
+    "top": 30.90625,
+    "right": 357,
+    "bottom": 296.9453125,
+    "left": 33
+  }
+}

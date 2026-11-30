@@ -7,6 +7,7 @@ import hashlib
 import html
 import json
 import re
+import shutil
 import markdown
 
 
@@ -14,7 +15,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
-    source = Path(__file__).resolve().parent.parent / "T02-october-trend-openads-v1.md"
+    root = Path(__file__).resolve().parent.parent
+    manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
+    source = root / manifest["article_file"]
     text = source.read_text(encoding="utf-8")
     heading, body = text.split("\n", 1)
     title = heading.removeprefix("# ")
@@ -38,6 +41,7 @@ def main():
     .article-body{font-size:17px;line-height:1.95;letter-spacing:-.2px;overflow-wrap:anywhere}
     .article-body p{margin:23px 0}.article-body h2{font-size:23px;line-height:1.55;letter-spacing:-.6px;margin:43px 0 18px;word-break:keep-all}
     .article-body strong{font-weight:750}.article-body hr{border:0;border-top:1px solid var(--line);margin:38px 0}
+    .article-figure{margin:32px 0;scroll-margin-top:24px}.article-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px}.article-figure figcaption{font-size:13px;line-height:1.75;letter-spacing:0;color:var(--muted);margin:11px 0 0}.article-figure a{padding:0;min-height:0;display:block}.article-figure figcaption a{display:inline;min-height:0}.article-figure .visual-label{display:inline-block;font-size:12px;font-weight:650;line-height:1.5;padding:4px 9px;border-radius:6px;background:#eee8f7;color:#624a80;margin:0 7px 3px 0}
     .article-body ul{padding-left:21px;font-size:14px;color:var(--muted);line-height:1.8}.article-body li{margin:10px 0}
     .article-body a{display:inline-block;min-height:44px;padding:7px 0;overflow-wrap:anywhere}
     .table-wrap{overflow:auto;margin:25px 0;border:1px solid var(--line);border-radius:10px;overscroll-behavior-x:contain}
@@ -58,7 +62,12 @@ def main():
     args.output.mkdir(parents=True, exist_ok=True)
     (args.output / "index.html").write_text(index, encoding="utf-8")
     (args.output / "article.html").write_text(article, encoding="utf-8")
-    print(json.dumps({"output": str(args.output), "title": title, "markdown_sha256": hashlib.sha256(text.encode()).hexdigest(), "files": ["index.html", "article.html"]}, ensure_ascii=False))
+    asset_names = re.findall(r'<img[^>]+src="assets/([^"/]+)"', text)
+    if asset_names:
+        (args.output / "assets").mkdir(exist_ok=True)
+        for name in asset_names:
+            shutil.copyfile(root / "assets" / name, args.output / "assets" / name)
+    print(json.dumps({"output": str(args.output), "source": source.name, "title": title, "markdown_sha256": hashlib.sha256(text.encode()).hexdigest(), "files": ["index.html", "article.html"] + ["assets/" + name for name in asset_names]}, ensure_ascii=False))
 
 
 if __name__ == "__main__":
