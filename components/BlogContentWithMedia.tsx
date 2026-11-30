@@ -1,4 +1,6 @@
 import { Fragment } from 'react'
+import type { SiteLanguage } from '@/lib/site-languages'
+import BlogMapsKeywordFigure from './BlogMapsKeywordFigure'
 import BlogInquiryGapFigure from './BlogInquiryGapFigure'
 import BlogLanguageSwitchFigure from './BlogLanguageSwitchFigure'
 import BlogClinicNavigationFigure from './BlogClinicNavigationFigure'
@@ -39,14 +41,31 @@ const MEDIA_INSERTIONS = [
   },
 ]
 
+const MAPS_KEYWORD_POST = 'homepage-seo-new-customer-keywords'
+const MAPS_KEYWORD_ANCHORS: Record<SiteLanguage, string> = {
+  ko: "<p>‘기미와 잡티 차이’를 찾는 사람은 두 가지가 어떻게 다른지 궁금할 수 있습니다. ‘강남 기미 피부과’를 찾는 사람이라면 어디에서 진료받을지 비교하고 있을 수 있겠지요.</p>",
+  en: "<p>Someone searching for “melasma vs dark spots” may want to understand the difference. Someone searching for a “melasma dermatologist Gangnam” may be comparing where to seek care.</p>",
+  ja: "<p>「肝斑とシミの違い」を検索する方は、どう見分けるのか知りたいのかもしれません。「江南 肝斑 皮膚科」と検索する方なら、どの医院で診てもらうかを比べている可能性があります。</p>",
+  zh: "<p>搜索“黄褐斑和色斑的区别”的人，可能想了解两者有什么不同。搜索“江南 黄褐斑 皮肤科”的人，则可能正在比较去哪家医院就诊。</p>",
+}
+
 interface Props {
+  language?: SiteLanguage
   postId: string
   html: string
   className: string
 }
 
-export default function BlogContentWithMedia({ postId, html, className }: Props) {
-  const insertions = MEDIA_INSERTIONS
+export default function BlogContentWithMedia({ postId, html, className, language = 'ko' }: Props) {
+  const media = postId === MAPS_KEYWORD_POST
+    ? [{
+      postId,
+      after: MAPS_KEYWORD_ANCHORS[language],
+      Figure: () => <BlogMapsKeywordFigure language={language} />,
+    }]
+    : language === 'ko' ? MEDIA_INSERTIONS : []
+
+  const insertions = media
     .filter(item => item.postId === postId)
     .map(item => ({ ...item, markerPosition: html.indexOf(item.after) }))
     .filter(item => item.markerPosition >= 0)
