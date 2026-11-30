@@ -13,5 +13,16 @@
   "ai_disclosure_preserved_in_parentheses": true,
   "definition_preserved_in_final_source_note": true,
   "published": false,
-  "scheduled": false
+  "scheduled": false,
+  "external_https_verification": {
+    "url": "https://sciences-assists-factor-impressed.trycloudflare.com/article.html?review=short-captions",
+    "status": 200,
+    "matches_local": true,
+    "tls_verified": true,
+    "html_sha256": "bc5875f657d1b88d4f7f0789c437bdef70512667503319466dde95f35b1b3b18",
+    "actual_captions": [
+      "일본인 방한객 전년 동월 비교 (출처: 한국관광공사)",
+      "일본인 관광객의 한국 매장 방문 (AI 생성 이미지)"
+    ]
+  }
 }
