@@ -1,0 +1,61 @@
+{
+  "date_kst": "2026-11-30",
+  "purpose": "Article 3 cafe traveler composition review",
+  "built_in_imagegen_calls": 1,
+  "higgsfield_video_jobs": 1,
+  "model": "magi_2",
+  "job_id": "008f55f6-584c-4e3e-b78e-0d3de92b750f",
+  "credits_quote": 10,
+  "credits_actual_spend": 10,
+  "spend_transaction": "2026-11-30T01:04:41.447589Z",
+  "balance_before": 443.5,
+  "balance_after": 433.5,
+  "gif": {
+    "width": 768,
+    "height": 432,
+    "frames": 51,
+    "duration_seconds": 4.26,
+    "loop": "infinite"
+  },
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "duration_seconds": 4.24,
+    "audio_streams": 0
+  },
+  "source_video": {
+    "width": 1920,
+    "height": 1080,
+    "frames": 106,
+    "duration_seconds": 4.24
+  },
+  "visual_review": {
+    "front_camera": true,
+    "phone_screen_not_visible_in_all_51_gif_frame_crops": true,
+    "story_contact_frames_reviewed": 8,
+    "motion": "phone -> look around -> phone",
+    "fictional_AI_illustration": true
+  },
+  "preview_url": "https://fans-explicit-perhaps-subtle.trycloudflare.com/",
+  "official_article_applied": false,
+  "production_deployed": false,
+  "files": {
+    "cafe-traveler-front.png": {
+      "bytes": 2356688,
+      "sha256": "de6e998cf7eee52bf071fd4ad4e989367bf80218d684648f7d1a551951c29c0f"
+    },
+    "cafe-traveler-front.gif": {
+      "bytes": 3867984,
+      "sha256": "81e1b7a99362f493a6a70cf7fbd4a291ef287e33ad918831e8c7b5e7b3853c76"
+    },
+    "cafe-traveler-front.mp4": {
+      "bytes": 616992,
+      "sha256": "fdfea20fab4902aa3d68276c91041d6903cb589cd9e0b3ac7d12f2b5444d5d39"
+    },
+    "cafe-traveler-front.jpg": {
+      "bytes": 127481,
+      "sha256": "8198d177ca4f1936b7195689e767b0e5291f5553d0b5c29a03dccd179ed08d4a"
+    }
+  },
+  "upload_recovery": "Initial remote PUT returned520; read check403, conditional If-None-Match:* PUT returned200; subsequent uploads all200 before confirmation. No generation retry."
+}

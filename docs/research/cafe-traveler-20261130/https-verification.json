@@ -1,0 +1,34 @@
+[
+  {
+    "path": "/",
+    "http": 200,
+    "bytes": 4623
+  },
+  {
+    "path": "/cafe-traveler-front.gif",
+    "http": 200,
+    "bytes": 3867984
+  },
+  {
+    "path": "/cafe-traveler-front.mp4",
+    "http": 200,
+    "bytes": 616992
+  },
+  {
+    "path": "/cafe-traveler-front.jpg",
+    "http": 200,
+    "bytes": 127481
+  },
+  {
+    "path": "/prompts.md",
+    "http": 404
+  },
+  {
+    "path": "/.env",
+    "http": 404
+  },
+  {
+    "path": "/api/test",
+    "http": 404
+  }
+]

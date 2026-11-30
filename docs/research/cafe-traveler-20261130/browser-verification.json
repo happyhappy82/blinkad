@@ -1,0 +1,52 @@
+[
+  {
+    "width": 390,
+    "documentWidth": 390,
+    "buttons": [
+      44,
+      44,
+      44,
+      44,
+      44,
+      44,
+      44
+    ],
+    "back": "https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes",
+    "list": "https://www.blinkad.kr/blog"
+  },
+  {
+    "width": 320,
+    "documentWidth": 320,
+    "buttons": [
+      44,
+      44,
+      44,
+      44,
+      44,
+      44,
+      44
+    ],
+    "back": "https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes",
+    "list": "https://www.blinkad.kr/blog"
+  },
+  {
+    "width": 1280,
+    "documentWidth": 1265,
+    "buttons": [
+      44,
+      44,
+      44,
+      44,
+      44,
+      44,
+      44
+    ],
+    "back": "https://www.blinkad.kr/blog/how-foreign-tourists-find-and-visit-korean-cafes",
+    "list": "https://www.blinkad.kr/blog"
+  },
+  {
+    "gif_play_pause": true,
+    "reduced_motion_still": true,
+    "video_loaded": true
+  }
+]

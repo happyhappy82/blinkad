@@ -1,0 +1,33 @@
+{
+  "job_id": "008f55f6-584c-4e3e-b78e-0d3de92b750f",
+  "model": "magi_2",
+  "credits_spent": 10,
+  "source_url": "https://d8j0ntlcm91z4.cloudfront.net/user_37VepJ9NostbCLJV8s8RQtD7jfy/hf_20261130_010441_008f55f6-584c-4e3e-b78e-0d3de92b750f.mp4",
+  "files": [
+    {
+      "name": "cafe-traveler-front.mp4",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37VepJ9NostbCLJV8s8RQtD7jfy/969544d8-efe0-4f91-9ad5-3c874adb1d66.mp4",
+      "media_id": "969544d8-efe0-4f91-9ad5-3c874adb1d66"
+    },
+    {
+      "name": "cafe-traveler-front.gif",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37VepJ9NostbCLJV8s8RQtD7jfy/849ccfe7-aa84-4587-a705-4a516b3ea1ce.gif",
+      "media_id": "849ccfe7-aa84-4587-a705-4a516b3ea1ce"
+    },
+    {
+      "name": "cafe-traveler-front.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37VepJ9NostbCLJV8s8RQtD7jfy/fd8d6350-3ec3-410c-bfab-10038106144c.jpg",
+      "media_id": "fd8d6350-3ec3-410c-bfab-10038106144c"
+    },
+    {
+      "name": "story-contact.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37VepJ9NostbCLJV8s8RQtD7jfy/163aac6a-1934-4d03-933f-5ba3a4be44e5.jpg",
+      "media_id": "163aac6a-1934-4d03-933f-5ba3a4be44e5"
+    },
+    {
+      "name": "phone-contact.jpg",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_37VepJ9NostbCLJV8s8RQtD7jfy/c27d1a19-a3db-4b75-9545-b87d4e1aaab5.jpg",
+      "media_id": "c27d1a19-a3db-4b75-9545-b87d4e1aaab5"
+    }
+  ]
+}
