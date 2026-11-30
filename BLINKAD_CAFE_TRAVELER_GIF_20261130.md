@@ -1,5 +1,7 @@
 # 카페 글 정면 여행자 GIF 구도 검토 — 2026-11-30
 
+**11월30일 후속:** 형님 승인 후 GIF를 카페 글 본문에 로컬 반영했다. 첫H2 첫 설명 뒤·코드1f6e355·본문 검토 https://fans-explicit-perhaps-subtle.trycloudflare.com/blog/how-foreign-tourists-find-and-visit-korean-cafes/ . BLINKAD_CAFE_TRAVELER_BODY_PREVIEW_20261130.md가 최신이며 공식 배포는 아직이다.
+
 형님 요청대로 외국인 여행자가 스마트폰으로 길을 확인하는 모습을 정면에서 보여주는 GIF를 제작했다. 휴대폰 화면은 보이지 않고 뒷면만 보이게 했다. 이전 ‘영업시간·메뉴·입구 정보 화면→길찾기 버튼’ 시연안은 이번 인물 중심 구도로 대체한다.
 
 검토 페이지: https://fans-explicit-perhaps-subtle.trycloudflare.com/

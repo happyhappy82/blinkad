@@ -1,0 +1,16 @@
+{
+  "pause_observed": true,
+  "resume_observed": true,
+  "reduced_motion_observed": true,
+  "initial_capture_timeout": true,
+  "initial_scroll_or_async_evaluation_timeout": true,
+  "mobile_screenshot_saved": true,
+  "external_back_click_timeout": true,
+  "timeout_reason_unconfirmed": true,
+  "same_taskspace_reused": 4,
+  "local_navigation_check": "passed",
+  "list_to_article": true,
+  "back_to_list": true,
+  "direct_entry_fallback": true,
+  "desktop_screenshot_saved": true
+}

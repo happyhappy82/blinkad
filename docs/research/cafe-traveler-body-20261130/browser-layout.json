@@ -1,0 +1,35 @@
+[
+  {
+    "width": 390,
+    "documentWidth": 390,
+    "figureWidth": 342,
+    "buttons": [
+      44,
+      44,
+      44,
+      44
+    ]
+  },
+  {
+    "width": 320,
+    "documentWidth": 320,
+    "figureWidth": 272,
+    "buttons": [
+      44,
+      44,
+      44,
+      44
+    ]
+  },
+  {
+    "width": 1280,
+    "documentWidth": 1265,
+    "figureWidth": 768,
+    "buttons": [
+      44,
+      44,
+      44,
+      44
+    ]
+  }
+]
