@@ -37,7 +37,8 @@ gap:8px;padding:7px 10px calc(7px + env(safe-area-inset-bottom));background:#101
 .review-index h2 a{padding-left:0}.review-index p{margin:7px 0;color:#b7bec9;font-size:14px}
 .review-index .review-languages a{border:1px solid #ffffff26}.review-main article [id$="-demo"]{scroll-margin-top:115px}
 .review-main article table{overflow-wrap:anywhere}
-.review-main #maps-keyword-demo video[hidden]{display:none}
+.review-main #maps-keyword-demo [hidden]{display:none}
+.review-main #maps-keyword-demo video:not([hidden]){display:block}
 html[lang="zh-Hans"] .review-main .keep-all{word-break:normal;overflow-wrap:anywhere}
 @media(max-width:500px){.review-top{padding:5px 12px}.review-top-inner{gap:4px}.review-top strong{font-size:14px}
 .review-top a{padding:0 7px;font-size:13px}.review-top .review-languages{gap:0}.review-bottom a{padding:0 9px;font-size:12px}}
@@ -55,25 +56,33 @@ back?.addEventListener('click', event => {
 const maps = document.querySelector('#maps-keyword-demo');
 if (maps) {
   const video = maps.querySelector('video');
+  const gif = maps.querySelector('img');
   const button = maps.querySelector('button[data-gif-src]');
-  let gif;
+  const pause = maps.querySelector('button[data-maps-pause]');
+  const preference = matchMedia('(prefers-reduced-motion: reduce)');
+  let playing = !preference.matches;
+  const updateGif = () => {
+    gif.src = playing ? button.dataset.gifSrc : video.getAttribute('poster');
+    pause.textContent = playing ? pause.dataset.pauseLabel : pause.dataset.resumeLabel;
+  };
   button.addEventListener('click', () => {
-    if (gif) {
-      gif.remove();
-      gif = undefined;
-      video.hidden = false;
-      button.textContent = button.dataset.gifLabel;
-      return;
-    }
     video.pause();
-    video.hidden = true;
-    gif = new Image(360, 780);
-    gif.alt = video.getAttribute('aria-label');
-    gif.className = 'block aspect-[780/1688] h-auto w-full object-contain';
-    gif.src = button.dataset.gifSrc;
-    video.after(gif);
-    button.textContent = button.dataset.videoLabel;
+    const showVideo = video.hidden;
+    video.classList.toggle('hidden', !showVideo);
+    video.hidden = !showVideo;
+    gif.hidden = showVideo;
+    pause.hidden = showVideo;
+    button.textContent = showVideo ? button.dataset.gifLabel : button.dataset.videoLabel;
   });
+  pause.addEventListener('click', () => {
+    playing = !playing;
+    updateGif();
+  });
+  preference.addEventListener('change', () => {
+    playing = !preference.matches;
+    updateGif();
+  });
+  if (!playing) updateGif();
 }
 for (const button of document.querySelectorAll('[data-review-animation]')) {
   const image = button.closest('figure').querySelector('img');
@@ -194,6 +203,8 @@ def main():
         for tag in article.select('[data-gif-src]'):
             tag['data-gif-src'] = asset(tag['data-gif-src'])
         for figure in article.select('figure'):
+            if figure.get('id') == 'maps-keyword-demo':
+                continue
             button = figure.find('button')
             img = figure.find('img')
             if button and img and img['src'].startswith(INDEX + 'assets/'):
@@ -208,7 +219,10 @@ def main():
             query = figure.video['aria-label']
             previous = figure.find_previous_sibling().find_all('p')[-1]
             assert query in previous.get_text(), (lang, query)
-            for url in [figure.video['src'], figure.video['poster'], figure.button['data-gif-src']]:
+            toggle = figure.select_one('[data-gif-src]')
+            assert figure.video.has_attr('hidden') and figure.img['src'] == toggle['data-gif-src']
+            assert not figure.img.has_attr('hidden')
+            for url in [figure.video['src'], figure.video['poster'], figure.img['src']]:
                 assert f'-{lang}' in url, url
         target = '#maps-keyword-demo' if number == '04' else {
             '01': '#clinic-navigation-demo', '02': '#geo-install-training-demo', '03': '#cafe-traveler-demo',

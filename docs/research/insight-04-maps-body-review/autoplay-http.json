@@ -1,0 +1,22 @@
+[
+  {
+    "language": "ko",
+    "gif_visible_in_initial_html": true,
+    "local_external_equal": true
+  },
+  {
+    "language": "en",
+    "gif_visible_in_initial_html": true,
+    "local_external_equal": true
+  },
+  {
+    "language": "ja",
+    "gif_visible_in_initial_html": true,
+    "local_external_equal": true
+  },
+  {
+    "language": "zh",
+    "gif_visible_in_initial_html": true,
+    "local_external_equal": true
+  }
+]

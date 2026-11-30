@@ -1,0 +1,35 @@
+{
+  "external_gif_without_click": [
+    {
+      "language": "ko",
+      "path": "/insight-review/assets/gangnam-melasma-maps-ko.gif",
+      "videoHidden": true,
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "language": "en",
+      "path": "/insight-review/assets/gangnam-melasma-maps-en.gif",
+      "videoHidden": true,
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "language": "ja",
+      "path": "/insight-review/assets/gangnam-melasma-maps-ja.gif",
+      "videoHidden": true,
+      "width": 390,
+      "scrollWidth": 390
+    },
+    {
+      "language": "zh",
+      "path": "/insight-review/assets/gangnam-melasma-maps-zh.gif",
+      "videoHidden": true,
+      "width": 390,
+      "scrollWidth": 390
+    }
+  ],
+  "local_pause_resume": true,
+  "local_video_toggle": true,
+  "reduced_motion_poster": true
+}
