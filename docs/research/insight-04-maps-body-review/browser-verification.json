@@ -1,0 +1,79 @@
+{
+  "layout": [
+    {
+      "language": "ko",
+      "width": 320,
+      "scrollWidth": 320,
+      "minButton": 44
+    },
+    {
+      "language": "ko",
+      "width": 390,
+      "scrollWidth": 390,
+      "minButton": 44
+    },
+    {
+      "language": "ko",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "minButton": 44
+    },
+    {
+      "language": "en",
+      "width": 320,
+      "scrollWidth": 320,
+      "minButton": 44
+    },
+    {
+      "language": "en",
+      "width": 390,
+      "scrollWidth": 390,
+      "minButton": 44
+    },
+    {
+      "language": "en",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "minButton": 44
+    },
+    {
+      "language": "ja",
+      "width": 320,
+      "scrollWidth": 320,
+      "minButton": 44
+    },
+    {
+      "language": "ja",
+      "width": 390,
+      "scrollWidth": 390,
+      "minButton": 44
+    },
+    {
+      "language": "ja",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "minButton": 44
+    },
+    {
+      "language": "zh",
+      "width": 320,
+      "scrollWidth": 320,
+      "minButton": 44
+    },
+    {
+      "language": "zh",
+      "width": 390,
+      "scrollWidth": 390,
+      "minButton": 44
+    },
+    {
+      "language": "zh",
+      "width": 1280,
+      "scrollWidth": 1265,
+      "minButton": 44
+    }
+  ],
+  "each_video_plays": true,
+  "gif_toggle": true,
+  "direct_back_to_index": true
+}

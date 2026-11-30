@@ -1,3 +1,4 @@
+import BlogContentWithMedia from '@/components/BlogContentWithMedia'
 import BlogCTA from '@/components/BlogCTA'
 import BlogRelatedArticles from '@/components/BlogRelatedArticles'
 import { getRelatedBlogArticles } from '@/lib/blog-related-articles'
@@ -82,8 +83,8 @@ export default async function ChineseBlogPost({ params }: Props) {
               </p>
             </div>
           </header>
-          <div className="prose prose-invert prose-lg max-w-none prose-headings:text-white prose-h2:mt-12 prose-h2:mb-6 prose-h2:text-2xl prose-p:text-gray-300 prose-p:leading-relaxed prose-strong:text-white prose-a:text-brand-blue prose-blockquote:text-gray-300 prose-table:w-full prose-th:border prose-th:border-gray-700 prose-th:bg-gray-900 prose-th:p-3 prose-th:text-left prose-td:border prose-td:border-gray-700 prose-td:p-3"
-            dangerouslySetInnerHTML={{ __html: content }} />
+          <BlogContentWithMedia postId={post.id} language="zh" html={content}
+            className="prose prose-invert prose-lg max-w-none prose-headings:text-white prose-h2:mt-12 prose-h2:mb-6 prose-h2:text-2xl prose-p:text-gray-300 prose-p:leading-relaxed prose-strong:text-white prose-a:text-brand-blue prose-blockquote:text-gray-300 prose-table:w-full prose-th:border prose-th:border-gray-700 prose-th:bg-gray-900 prose-th:p-3 prose-th:text-left prose-td:border prose-td:border-gray-700 prose-td:p-3" />
           {!hasProductConsultation && <BlogCTA language="zh" copy={getBlogConsultation(original, "zh")} />}
           <BlogRelatedArticles articles={relatedArticles} language="zh" />
         </div>
