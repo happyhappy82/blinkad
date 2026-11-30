@@ -37,8 +37,6 @@ gap:8px;padding:7px 10px calc(7px + env(safe-area-inset-bottom));background:#101
 .review-index h2 a{padding-left:0}.review-index p{margin:7px 0;color:#b7bec9;font-size:14px}
 .review-index .review-languages a{border:1px solid #ffffff26}.review-main article [id$="-demo"]{scroll-margin-top:115px}
 .review-main article table{overflow-wrap:anywhere}
-.review-main #maps-keyword-demo [hidden]{display:none}
-.review-main #maps-keyword-demo video:not([hidden]){display:block}
 html[lang="zh-Hans"] .review-main .keep-all{word-break:normal;overflow-wrap:anywhere}
 @media(max-width:500px){.review-top{padding:5px 12px}.review-top-inner{gap:4px}.review-top strong{font-size:14px}
 .review-top a{padding:0 7px;font-size:13px}.review-top .review-languages{gap:0}.review-bottom a{padding:0 9px;font-size:12px}}
@@ -53,37 +51,6 @@ back?.addEventListener('click', event => {
     history.back();
   }
 });
-const maps = document.querySelector('#maps-keyword-demo');
-if (maps) {
-  const video = maps.querySelector('video');
-  const gif = maps.querySelector('img');
-  const button = maps.querySelector('button[data-gif-src]');
-  const pause = maps.querySelector('button[data-maps-pause]');
-  const preference = matchMedia('(prefers-reduced-motion: reduce)');
-  let playing = !preference.matches;
-  const updateGif = () => {
-    gif.src = playing ? button.dataset.gifSrc : video.getAttribute('poster');
-    pause.textContent = playing ? pause.dataset.pauseLabel : pause.dataset.resumeLabel;
-  };
-  button.addEventListener('click', () => {
-    video.pause();
-    const showVideo = video.hidden;
-    video.classList.toggle('hidden', !showVideo);
-    video.hidden = !showVideo;
-    gif.hidden = showVideo;
-    pause.hidden = showVideo;
-    button.textContent = showVideo ? button.dataset.gifLabel : button.dataset.videoLabel;
-  });
-  pause.addEventListener('click', () => {
-    playing = !playing;
-    updateGif();
-  });
-  preference.addEventListener('change', () => {
-    playing = !preference.matches;
-    updateGif();
-  });
-  if (!playing) updateGif();
-}
 for (const button of document.querySelectorAll('[data-review-animation]')) {
   const image = button.closest('figure').querySelector('img');
   const poster = image.getAttribute('src');
@@ -200,11 +167,9 @@ def main():
                 elif value.startswith('/') and not value.startswith('//'):
                     tag[attr] = ORIGIN + value
             tag.attrs.pop('srcset', None)
-        for tag in article.select('[data-gif-src]'):
-            tag['data-gif-src'] = asset(tag['data-gif-src'])
+        for tag in article.select('#maps-keyword-demo picture > source[srcset]'):
+            tag['srcset'] = asset(tag['srcset'])
         for figure in article.select('figure'):
-            if figure.get('id') == 'maps-keyword-demo':
-                continue
             button = figure.find('button')
             img = figure.find('img')
             if button and img and img['src'].startswith(INDEX + 'assets/'):
@@ -216,14 +181,13 @@ def main():
         figure = article.select_one('#maps-keyword-demo')
         if number == '04':
             assert figure and figure['data-language'] == lang
-            query = figure.video['aria-label']
+            query = figure.img['alt']
             previous = figure.find_previous_sibling().find_all('p')[-1]
             assert query in previous.get_text(), (lang, query)
-            toggle = figure.select_one('[data-gif-src]')
-            assert figure.video.has_attr('hidden') and figure.img['src'] == toggle['data-gif-src']
-            assert not figure.img.has_attr('hidden')
-            for url in [figure.video['src'], figure.video['poster'], figure.img['src']]:
-                assert f'-{lang}' in url, url
+            assert figure.figcaption.get_text(strip=True) == query
+            assert not figure.select('button, video, a')
+            assert figure.img['src'].endswith(f'-{lang}.gif')
+            assert figure.picture.source['srcset'].endswith(f'-{lang}-poster.jpg')
         target = '#maps-keyword-demo' if number == '04' else {
             '01': '#clinic-navigation-demo', '02': '#geo-install-training-demo', '03': '#cafe-traveler-demo',
         }[number]
