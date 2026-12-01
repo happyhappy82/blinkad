@@ -1,0 +1,98 @@
+✔ approved inbound-tourism wording is exact and separate from other page defaults (2.139042ms)
+✔ public routes get an English equivalent with query and fragment preserved (0.201791ms)
+✔ private routes, assets, external URLs and untranslated articles are never localized (0.086625ms)
+✔ reciprocal language alternates keep Korean as the default (0.337541ms)
+✔ four-language subdirectories preserve pages, query strings and anchors (0.297583ms)
+✖ Japanese and Simplified Chinese dictionaries cover the full reviewed source inventory (13.701375ms)
+✔ international phone validation supports country codes without accepting arbitrary text (0.166709ms)
+✔ English generated forms retain the receiver and enable international phone validation (2.000791ms)
+✔ English modules reuse assets and omit the Korean blog body payload (0.451625ms)
+✖ reviewed copy retains source structure and consistent display names (53.147125ms)
+✔ hospital demo preserves question and procedure topics across all four languages (0.648875ms)
+✔ restaurant demo labels examples and corrects food translations without reserving bar seats (0.299875ms)
+✔ demo opacity utilities use supported arbitrary values and mobile clinic header stays in flow (15.114583ms)
+✔ reviewed English articles have real equivalents without inventing other translations (0.319667ms)
+✔ Japanese articles link only to available language editions (60.12575ms)
+✔ Chinese editions have real reciprocal paths and leave untranslated articles in Korean (6.475875ms)
+ℹ tests 16
+ℹ suites 0
+ℹ pass 14
+ℹ fail 2
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3142.651083
+
+✖ failing tests:
+
+test at scripts/site-languages.test.ts:2:5432
+✖ Japanese and Simplified Chinese dictionaries cover the full reviewed source inventory (13.701375ms)
+  AssertionError [ERR_ASSERTION]: <p>블링크애드 권순현 대표와 강기현 이사는 11월 26일 강남메디컬투어센터에서 열린 ‘2
+  + actual - expected
+  
+    [
+      '<p>',
+      '</p>',
+      '<p>',
+      '</p>',
+      '<figure class="news-event-figure" style="max-width:560px;margin:36px auto 44px">',
+  +   '<a aria-label="会場案内の写真を拡大して見る" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">',
+  +   '<img alt="2026年度第4四半期の江南メディカルツアーセンター・ビジネスミーティングとAIプログラム説明会の会場案内" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>',
+  -   '<a aria-label="행사 안내 사진 크게 보기" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">',
+  -   '<img alt="2026년 4분기 강남메디컬투어센터 비즈니스 미팅의 AI 프로그램 설명회 및 비즈니스 미팅 행사 안내 화면" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>',
+      '</a>',
+      '<figcaption style="margin-top:12px;font-size:12px;line-height:1.8;color:#9ca3af">',
+      '</figcaption>',
+      '</figure>',
+      '<h2>',
+  
+      at TestContext.<anonymous> (/Users/mcbookpro/Documents/Claude Code/sites/blinkad/scripts/site-languages.test.ts:65:42)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: false,
+    code: 'ERR_ASSERTION',
+    actual: [ '<p>', '</p>', '<p>', '</p>', '<figure class="news-event-figure" style="max-width:560px;margin:36px auto 44px">', '<a aria-label="会場案内の写真を拡大して見る" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">', '<img alt="2026年度第4四半期の江南メディカルツアーセンター・ビジネスミーティングとAIプログラム説明会の会場案内" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>', '</a>', '<figcaption style="margin-top:12px;font-size:12px;line-height:1.8;color:#9ca3af">', '</figcaption>', '</figure>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>' ],
+    expected: [ '<p>', '</p>', '<p>', '</p>', '<figure class="news-event-figure" style="max-width:560px;margin:36px auto 44px">', '<a aria-label="행사 안내 사진 크게 보기" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">', '<img alt="2026년 4분기 강남메디컬투어센터 비즈니스 미팅의 AI 프로그램 설명회 및 비즈니스 미팅 행사 안내 화면" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>', '</a>', '<figcaption style="margin-top:12px;font-size:12px;line-height:1.8;color:#9ca3af">', '</figcaption>', '</figure>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }
+
+test at scripts/site-languages.test.ts:2:8439
+✖ reviewed copy retains source structure and consistent display names (53.147125ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
+  + actual - expected
+  
+    [
+      '<p>',
+      '</p>',
+      '<p>',
+      '</p>',
+      '<figure class="news-event-figure" style="max-width:560px;margin:36px auto 44px">',
+  +   '<a aria-label="View the full-size event photo" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">',
+  +   '<img alt="Event display for the fourth-quarter 2026 Gangnam Medical Tour Center business meeting and AI program briefing" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>',
+  -   '<a aria-label="행사 안내 사진 크게 보기" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">',
+  -   '<img alt="2026년 4분기 강남메디컬투어센터 비즈니스 미팅의 AI 프로그램 설명회 및 비즈니스 미팅 행사 안내 화면" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>',
+      '</a>',
+      '<figcaption style="margin-top:12px;font-size:12px;line-height:1.8;color:#9ca3af">',
+      '</figcaption>',
+      '</figure>',
+      '<h2>',
+  
+      at TestContext.<anonymous> (/Users/mcbookpro/Documents/Claude Code/sites/blinkad/scripts/site-languages.test.ts:114:42)
+      at Test.runInAsyncScope (node:async_hooks:213:14)
+      at Test.run (node:internal/test_runner/test:1106:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:788:18)
+      at Test.postRun (node:internal/test_runner/test:1235:19)
+      at Test.run (node:internal/test_runner/test:1163:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:788:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: [ '<p>', '</p>', '<p>', '</p>', '<figure class="news-event-figure" style="max-width:560px;margin:36px auto 44px">', '<a aria-label="View the full-size event photo" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">', '<img alt="Event display for the fourth-quarter 2026 Gangnam Medical Tour Center business meeting and AI program briefing" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>', '</a>', '<figcaption style="margin-top:12px;font-size:12px;line-height:1.8;color:#9ca3af">', '</figcaption>', '</figure>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>' ],
+    expected: [ '<p>', '</p>', '<p>', '</p>', '<figure class="news-event-figure" style="max-width:560px;margin:36px auto 44px">', '<a aria-label="행사 안내 사진 크게 보기" href="/news/gangnam-business-meeting-event-board-20261126.jpg" rel="noopener noreferrer" target="_blank">', '<img alt="2026년 4분기 강남메디컬투어센터 비즈니스 미팅의 AI 프로그램 설명회 및 비즈니스 미팅 행사 안내 화면" loading="lazy" src="/news/gangnam-business-meeting-event-board-20261126.jpg" style="display:block;width:100%;height:auto;margin:0;border-radius:8px"/>', '</a>', '<figcaption style="margin-top:12px;font-size:12px;line-height:1.8;color:#9ca3af">', '</figcaption>', '</figure>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>', '<h2>', '</h2>', '<p>', '</p>', '<p>', '</p>' ],
+    operator: 'deepStrictEqual',
+    diff: 'simple'
+  }

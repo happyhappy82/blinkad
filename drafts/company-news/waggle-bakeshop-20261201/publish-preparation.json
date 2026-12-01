@@ -1,0 +1,29 @@
+{
+  "approval": "2026-12-01 사용자: 이거 넣어서 글 올려줘 회사소식에 + 사진 첨부",
+  "approved_source_commit": "bcb2725",
+  "article_body_sha256": "9850a4efd18c196b1830f7f08415633168ccece67734417a973b3b8ffb2bdfd0",
+  "slug": "yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+  "publication_date": "2026-12-01",
+  "event_date_in_body": false,
+  "title": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력 논의",
+  "photo_source": "/Users/mcbookpro/.local/share/blinkad/dashboard-codex/manager/attachments/fee43a85-a0a6-45e0-a667-3db348414faa/1-IMG_20261201_084708_432.jpg",
+  "photo_sha256": "eb876356d7e659b5fd52b429094f126785ef8e7fc857282fd66cd6a6e1c062c2",
+  "photo_unchanged": true,
+  "photo_dimensions": [
+    2654,
+    3950
+  ],
+  "photo_layout": "portrait / object-contain",
+  "image_caption": "와글와글베이크샵 대표와 블링크애드 권순현 대표·강기현 이사",
+  "mou_claim_not_added": true,
+  "date_is_publication_date": true,
+  "runtime_source_commit": "4d0ec66",
+  "main_commit": "ddaab6d4be582fbe08952c02266085f320946577",
+  "deployment_url": "https://blinkad-8ezerrmce-aijeonginsight-1976s-projects.vercel.app",
+  "deployment_lookup": "vercel ls blinkad --scope aijeonginsight-1976s-projects --meta githubCommitSha=ddaab6d4be582fbe08952c02266085f320946577",
+  "deployment_status_observed": "READY",
+  "local_build_exit_code": 0,
+  "deployment_id": "dpl_24qPcGotsxtFnfn1eQ67Z7GqtTej",
+  "published_url": "https://www.blinkad.kr/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+  "publication_verified_at": "2026-12-01T14:01:26.234234+09:00"
+}

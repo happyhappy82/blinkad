@@ -1,0 +1,29 @@
+{
+  "base_main": "e9a7a44706497ee47c4a655204df31b5f7f272e3",
+  "approved_body_source_commit": "bcb2725",
+  "approved_body_sha256": "9850a4efd18c196b1830f7f08415633168ccece67734417a973b3b8ffb2bdfd0",
+  "photo_unchanged_sha256": "eb876356d7e659b5fd52b429094f126785ef8e7fc857282fd66cd6a6e1c062c2",
+  "existing_news_source_bytes_preserved": true,
+  "existing_dictionary_values_preserved": true,
+  "new_translations": {
+    "en": 5,
+    "ja": 5,
+    "zh": 5
+  },
+  "language_test_current": {
+    "total": 16,
+    "passed": 14,
+    "failed": 2
+  },
+  "language_test_baseline": {
+    "total": 16,
+    "passed": 14,
+    "failed": 2
+  },
+  "preexisting_failures": "두 기존 검사에서 강남메디컬 회사소식 HTML 태그 전체를 비교해, 정상 번역된 aria-label/alt 속성이 한국어 원문과 다르다는 이유로 실패. 현재 운영 main에서도 같은 2개 실패를 재현했다. 이번 원고·템플릿의 신규 오류가 아니며 기존 번역/검사는 변경하지 않았다.",
+  "new_article_tag_sequence_verified": true,
+  "localization_review": "작성자 의미·이름·조건·협력 논의 범위 재독. 독립 감수 아님.",
+  "publication_authorization": "2026-12-01 사용자 회사소식 게시 지시와 현장 사진 첨부",
+  "event_date_not_asserted": true,
+  "post_date_is_publication_date": "2026-12-01"
+}

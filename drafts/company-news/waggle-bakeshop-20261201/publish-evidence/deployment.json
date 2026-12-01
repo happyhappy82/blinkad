@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-12-01T14:01:26.234234+09:00",
+  "id": "dpl_24qPcGotsxtFnfn1eQ67Z7GqtTej",
+  "url": "blinkad-8ezerrmce-aijeonginsight-1976s-projects.vercel.app",
+  "target": "production",
+  "readyState": "READY",
+  "aliases": [
+    "www.blinkad.kr",
+    "blog.blinkad.kr",
+    "blinkad.vercel.app",
+    "blinkad.kr",
+    "blinkad-aijeonginsight-1976s-projects.vercel.app",
+    "blinkad-git-main-aijeonginsight-1976s-projects.vercel.app"
+  ],
+  "main_commit": "ddaab6d4be582fbe08952c02266085f320946577",
+  "commit_mapping": "Existing Vercel Git deployment selected using vercel ls blinkad --meta githubCommitSha=ddaab6d4be582fbe08952c02266085f320946577",
+  "duplicate_manual_deploy": false
+}

@@ -1,0 +1,48 @@
+{
+  "taskSpace": 202,
+  "checked_at": "2026-12-01T05:00:38.907Z",
+  "desktop": {
+    "viewport": 1280,
+    "documentWidth": 1265,
+    "photoLoaded": true,
+    "photoFit": "contain",
+    "screenshot": "desktop.png"
+  },
+  "mobile": [
+    {
+      "viewport": 390,
+      "documentWidth": 390,
+      "noHorizontalOverflow": true,
+      "photo": [
+        {
+          "loaded": true,
+          "objectFit": "contain",
+          "width": 350,
+          "height": 525
+        }
+      ],
+      "caption": "와글와글베이크샵 대표와 블링크애드 권순현 대표·강기현 이사",
+      "title": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력 논의",
+      "closing": "블링크애드는 앞으로 더 다양한 기업과 브랜드에 구글마케팅과 AI 검색 노출을 고려한 외국인 마케팅 서비스를 제공하겠습니다. 기업별 사업 특성과 고객층에 맞춰 다국어 웹사이트·콘텐츠 운영을 지원하겠습니다."
+    },
+    {
+      "viewport": 320,
+      "documentWidth": 320,
+      "noHorizontalOverflow": true,
+      "photo": [
+        {
+          "loaded": true,
+          "objectFit": "contain",
+          "width": 280,
+          "height": 420
+        }
+      ],
+      "caption": "와글와글베이크샵 대표와 블링크애드 권순현 대표·강기현 이사",
+      "title": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력 논의",
+      "closing": "블링크애드는 앞으로 더 다양한 기업과 브랜드에 구글마케팅과 AI 검색 노출을 고려한 외국인 마케팅 서비스를 제공하겠습니다. 기업별 사업 특성과 고객층에 맞춰 다국어 웹사이트·콘텐츠 운영을 지원하겠습니다."
+    }
+  ],
+  "actualMobileDeviceTested": false,
+  "mobile_screenshot": "mobile.png",
+  "visual_review": "Desktop and mobile screenshots viewed: sign and all three people visible, portrait uncropped."
+}

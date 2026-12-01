@@ -1,20 +1,22 @@
 {
-  "status": "draft_pending_relationship_confirmation",
+  "status": "published",
   "created_at": "2026-12-01T11:09:43.398983+09:00",
   "id": "waggle-bakeshop-foreign-marketing-draft-20261201",
   "title": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력 논의",
   "excerpt": "블링크애드 권순현 대표와 강기현 이사가 와글와글베이크샵을 방문해 운영사인 영동식품 주식회사 측과 외국인 고객 유치를 위한 마케팅 협력 방향을 논의했습니다.",
-  "date": null,
+  "date": "2026.12.01",
   "category": "외국인 마케팅",
   "bodyFile": "body.html",
-  "imageUrls": [],
+  "imageUrls": [
+    "/news/waggle-bakeshop-blinkad-visit-20261201.jpg"
+  ],
   "caption": "와글와글베이크샵 대표와 블링크애드 권순현 대표·강기현 이사",
-  "image_original_received": false,
-  "published": false,
+  "image_original_received": true,
+  "published": true,
   "scheduled": false,
   "event_date_confirmed": false,
-  "editorial_premise": "외국인 마케팅 협력 논의를 했다는 전제의 검토용 초안. 확정된 협약 체결로 표현하지 않음.",
-  "relationship_confirmation": "pending_user_reply",
+  "editorial_premise": "2026-12-01 사용자가 현재 협력 논의 기사와 수정된 마무리·실제 사진의 회사소식 게시를 승인. 업무협약 체결 주장은 추가하지 않음.",
+  "relationship_confirmation": "user_approved_publication_of_discussion_article_20261201",
   "headline_if_agreement_confirmed": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력",
   "headline_if_formal_mou_confirmed": "블링크애드, 영동식품 주식회사와 외국인 마케팅 업무협약",
   "body_sha256": "9850a4efd18c196b1830f7f08415633168ccece67734417a973b3b8ffb2bdfd0",
@@ -38,7 +40,7 @@
     }
   ],
   "revision": 4,
-  "updated_at": "2026-12-01T13:34:47.539933+09:00",
+  "updated_at": "2026-12-01T14:01:26.234234+09:00",
   "operator_company": "영동식품 주식회사",
   "store_brand": "와글와글베이크샵",
   "operator_relationship_source": "2026-12-01 사용자 직접 제공",
@@ -53,5 +55,14 @@
     "AEO",
     "GEO",
     "AI검색노출"
-  ]
+  ],
+  "imageLayout": "portrait",
+  "publishedUrl": "https://www.blinkad.kr/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+  "published_at": "2026-12-01T14:01:26.234234+09:00",
+  "publication_date": "2026-12-01",
+  "runtime_source_commit": "4d0ec66",
+  "main_commit": "ddaab6d4be582fbe08952c02266085f320946577",
+  "deployment_id": "dpl_24qPcGotsxtFnfn1eQ67Z7GqtTej",
+  "deployment_status": "READY",
+  "publication_verified": true
 }

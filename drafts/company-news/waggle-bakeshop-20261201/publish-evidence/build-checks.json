@@ -1,0 +1,50 @@
+{
+  "build_command": "npm run build",
+  "exit_code": 0,
+  "route_generation": "✓ Generating static pages (693/693)",
+  "article_routes": [
+    {
+      "language": "ja",
+      "path": ".next/server/app/ja/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201.html",
+      "title": "BlinkAd、Yeongdong Food Co., Ltd.と外国人向けマーケティング協力を協議",
+      "canonical": "https://www.blinkad.kr/ja/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_characters": 1074,
+      "photo_contain": true,
+      "caption": "Wagle Wagle Bake Shopの代表者と、BlinkAdのSoonhyun Kwon代表・Kihyun Kangディレクター"
+    },
+    {
+      "language": "zh",
+      "path": ".next/server/app/zh/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201.html",
+      "title": "BlinkAd与Yeongdong Food Co., Ltd.探讨外国顾客营销合作",
+      "canonical": "https://www.blinkad.kr/zh/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_characters": 773,
+      "photo_contain": true,
+      "caption": "Wagle Wagle Bake Shop代表与BlinkAd代表Soonhyun Kwon、总监Kihyun Kang"
+    },
+    {
+      "language": "ko",
+      "path": ".next/server/app/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201.html",
+      "title": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력 논의",
+      "canonical": "https://www.blinkad.kr/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_characters": 1099,
+      "photo_contain": true,
+      "caption": "와글와글베이크샵 대표와 블링크애드 권순현 대표·강기현 이사"
+    },
+    {
+      "language": "en",
+      "path": ".next/server/app/en/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201.html",
+      "title": "BlinkAd Discusses Marketing Cooperation for Foreign Customers with Yeongdong Food Co., Ltd.",
+      "canonical": "https://www.blinkad.kr/en/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_characters": 2271,
+      "photo_contain": true,
+      "caption": "A representative of Wagle Wagle Bake Shop with BlinkAd representative Soonhyun Kwon and director Kihyun Kang"
+    }
+  ],
+  "approved_korean_body_exact": true,
+  "existing_warnings": [
+    "기존 블로그 검증 점수/이미지 경고",
+    "ERP libheif require 경고",
+    "Browserslist 데이터 갱신 안내"
+  ],
+  "new_article_count": 4
+}

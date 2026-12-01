@@ -1,0 +1,77 @@
+{
+  "checked_at": "2026-12-01T13:59:58.938472+09:00",
+  "production_commit": "ddaab6d4be582fbe08952c02266085f320946577",
+  "deployment_id": "dpl_24qPcGotsxtFnfn1eQ67Z7GqtTej",
+  "deployment_state": "READY",
+  "article_url": "https://www.blinkad.kr/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+  "routes": {
+    "ko": {
+      "status": 200,
+      "url": "https://www.blinkad.kr/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "title": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력 논의",
+      "canonical": "https://www.blinkad.kr/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_present": true,
+      "caption": "와글와글베이크샵 대표와 블링크애드 권순현 대표·강기현 이사",
+      "image_src": "/_next/image?url=%2Fnews%2Fwaggle-bakeshop-blinkad-visit-20261201.jpg&w=3840&q=75",
+      "image_object_contain": true,
+      "robots": null,
+      "approved_body_text_exact": true,
+      "closing_exact": true
+    },
+    "en": {
+      "status": 200,
+      "url": "https://www.blinkad.kr/en/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "title": "BlinkAd Discusses Marketing Cooperation for Foreign Customers with Yeongdong Food Co., Ltd.",
+      "canonical": "https://www.blinkad.kr/en/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_present": true,
+      "caption": "A representative of Wagle Wagle Bake Shop with BlinkAd representative Soonhyun Kwon and director Kihyun Kang",
+      "image_src": "/_next/image?url=%2Fnews%2Fwaggle-bakeshop-blinkad-visit-20261201.jpg&w=3840&q=75",
+      "image_object_contain": true,
+      "robots": null,
+      "article_body_no_hangul": true
+    },
+    "ja": {
+      "status": 200,
+      "url": "https://www.blinkad.kr/ja/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "title": "BlinkAd、Yeongdong Food Co., Ltd.と外国人向けマーケティング協力を協議",
+      "canonical": "https://www.blinkad.kr/ja/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_present": true,
+      "caption": "Wagle Wagle Bake Shopの代表者と、BlinkAdのSoonhyun Kwon代表・Kihyun Kangディレクター",
+      "image_src": "/_next/image?url=%2Fnews%2Fwaggle-bakeshop-blinkad-visit-20261201.jpg&w=3840&q=75",
+      "image_object_contain": true,
+      "robots": null,
+      "article_body_no_hangul": true
+    },
+    "zh": {
+      "status": 200,
+      "url": "https://www.blinkad.kr/zh/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "title": "BlinkAd与Yeongdong Food Co., Ltd.探讨外国顾客营销合作",
+      "canonical": "https://www.blinkad.kr/zh/news/yeongdong-food-wagle-wagle-foreign-marketing-20261201",
+      "body_present": true,
+      "caption": "Wagle Wagle Bake Shop代表与BlinkAd代表Soonhyun Kwon、总监Kihyun Kang",
+      "image_src": "/_next/image?url=%2Fnews%2Fwaggle-bakeshop-blinkad-visit-20261201.jpg&w=3840&q=75",
+      "image_object_contain": true,
+      "robots": null,
+      "article_body_no_hangul": true
+    }
+  },
+  "photo": {
+    "status": 200,
+    "bytes": 2829311,
+    "sha256": "eb876356d7e659b5fd52b429094f126785ef8e7fc857282fd66cd6a6e1c062c2",
+    "source_unchanged": true
+  },
+  "news_list": {
+    "status": 200,
+    "contains_article": true
+  },
+  "news_sitemap": {
+    "status": 200,
+    "contains_article": true
+  },
+  "optimized_image": {
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes": 1057489
+  }
+}

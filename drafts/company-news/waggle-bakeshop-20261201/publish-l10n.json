@@ -1,0 +1,25 @@
+{
+  "languages": {
+    "en": {
+      "new_keys": 5,
+      "previous_values_unchanged": true,
+      "html_tag_sequence_preserved": true,
+      "foreign_article_has_no_hangul": true
+    },
+    "ja": {
+      "new_keys": 5,
+      "previous_values_unchanged": true,
+      "html_tag_sequence_preserved": true,
+      "foreign_article_has_no_hangul": true
+    },
+    "zh": {
+      "new_keys": 5,
+      "previous_values_unchanged": true,
+      "html_tag_sequence_preserved": true,
+      "foreign_article_has_no_hangul": true
+    }
+  },
+  "company_romanization": "Yeongdong Food Co., Ltd. is a transliteration/translation of the user-provided Korean name, not a separately verified registered English corporate name.",
+  "brand_english": "Wagle Wagle Bake Shop from the supplied storefront sign",
+  "person_names": "Retain existing site conventions: Soonhyun Kwon / Kihyun Kang"
+}
