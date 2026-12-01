@@ -187,21 +187,25 @@ export default async function NewsPostPage({ params }: Props) {
           </header>
 
           {post.imageUrls && post.imageUrls.length > 0 && (
-            <div className={`mb-10 grid gap-3 md:mb-14 md:gap-4 ${post.imageLayout === 'wide' ? '' : 'sm:grid-cols-2'}`}>
+            <div className={`mb-10 grid gap-3 md:mb-14 md:gap-4 ${post.imageLayout === 'portrait' ? 'mx-auto w-full max-w-xl' : post.imageLayout === 'wide' ? '' : 'sm:grid-cols-2'}`}>
               {post.imageUrls.map((imageUrl, index) => (
-                <div
-                  key={imageUrl}
-                  className={`relative overflow-hidden rounded-lg bg-gray-900 ${post.imageLayout === 'wide' ? 'aspect-video' : 'aspect-[16/10]'}`}
-                >
-                  <Image
-                    src={imageUrl}
-                    alt={`${post.imageAlt ?? post.title} ${index + 1}`}
-                    fill
-                    className="object-cover"
-                    sizes={post.imageLayout === 'wide' ? '(max-width: 896px) calc(100vw - 40px), 896px' : '(max-width: 640px) calc(100vw - 40px), 440px'}
-                    priority={index === 0}
-                  />
-                </div>
+                <figure key={imageUrl}>
+                  <div className={`relative overflow-hidden rounded-lg bg-gray-900 ${post.imageLayout === 'portrait' ? 'aspect-[2/3]' : post.imageLayout === 'wide' ? 'aspect-video' : 'aspect-[16/10]'}`}>
+                    <Image
+                      src={imageUrl}
+                      alt={`${post.imageAlt ?? post.title} ${index + 1}`}
+                      fill
+                      className={post.imageLayout === 'portrait' ? 'object-contain' : 'object-cover'}
+                      sizes={post.imageLayout === 'portrait' ? '(max-width: 640px) calc(100vw - 40px), 576px' : post.imageLayout === 'wide' ? '(max-width: 896px) calc(100vw - 40px), 896px' : '(max-width: 640px) calc(100vw - 40px), 440px'}
+                      priority={index === 0}
+                    />
+                  </div>
+                  {post.imageLayout === 'portrait' && post.imageAlt && (
+                    <figcaption className="mt-3 text-sm leading-7 text-gray-400">
+                      {post.imageAlt}
+                    </figcaption>
+                  )}
+                </figure>
               ))}
             </div>
           )}
