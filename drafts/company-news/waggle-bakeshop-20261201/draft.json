@@ -17,17 +17,35 @@
   "relationship_confirmation": "pending_user_reply",
   "headline_if_agreement_confirmed": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력",
   "headline_if_formal_mou_confirmed": "블링크애드, 영동식품 주식회사와 외국인 마케팅 업무협약",
-  "body_sha256": "631411d1b932eb12848bd64ba6da8a16e14f50f0c40a7f2c5f70b9d4e3f6c34d",
+  "body_sha256": "5903b8403b9c66b1bd8459d859e5fde8a27722a940394e860ec6fc0ae8276044",
   "previous_revisions": [
     {
       "title": "블링크애드, 와글와글베이크샵과 외국인 마케팅 협력 논의",
       "body_sha256": "7cce4e8e0ec0943502d1d4ed1778b2af580be22ddaa35e307f7911cd23e7fc3d",
       "commit": "b21e8f0"
+    },
+    {
+      "revision": 2,
+      "title": "블링크애드, 영동식품 주식회사와 외국인 마케팅 협력 논의",
+      "body_sha256": "631411d1b932eb12848bd64ba6da8a16e14f50f0c40a7f2c5f70b9d4e3f6c34d",
+      "commit": "d3c5ca0"
     }
   ],
-  "revision": 2,
-  "updated_at": "2026-12-01T13:21:39.191218+09:00",
+  "revision": 3,
+  "updated_at": "2026-12-01T13:27:57.264797+09:00",
   "operator_company": "영동식품 주식회사",
   "store_brand": "와글와글베이크샵",
-  "operator_relationship_source": "2026-12-01 사용자 직접 제공"
+  "operator_relationship_source": "2026-12-01 사용자 직접 제공",
+  "body_text_characters": 1072,
+  "keywords": [
+    "외국인 마케팅",
+    "구글마케팅",
+    "구글맵 마케팅",
+    "AI 검색 노출",
+    "다국어 홈페이지",
+    "외국어 콘텐츠",
+    "AEO",
+    "GEO",
+    "AI검색노출"
+  ]
 }
