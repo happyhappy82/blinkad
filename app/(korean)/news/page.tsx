@@ -62,7 +62,7 @@ export default function NewsPage() {
                       src={featuredPost.imageUrls[0]}
                       alt={featuredPost.imageAlt ?? featuredPost.title}
                       fill
-                      className="object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                      className={`${featuredPost.imageLayout === 'portrait' ? 'object-contain' : 'object-cover'} transition-transform duration-500 group-hover:scale-[1.02]`}
                       sizes="(max-width: 768px) calc(100vw - 40px), 680px"
                       priority
                     />
@@ -107,7 +107,7 @@ export default function NewsPage() {
                             src={post.imageUrls[0]}
                             alt={post.imageAlt ?? post.title}
                             fill
-                              className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                              className={`${post.imageLayout === 'portrait' ? 'object-contain' : 'object-cover'} transition-transform duration-500 group-hover:scale-[1.03]`}
                               sizes="150px"
                           />
                           </div>
