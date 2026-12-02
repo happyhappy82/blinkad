@@ -7,6 +7,7 @@ import BlogClinicNavigationFigure from './BlogClinicNavigationFigure'
 import BlogGeoCoffeePhoto from './BlogGeoCoffeePhoto'
 import BlogGeoInstallationFigure from './BlogGeoInstallationFigure'
 import BlogCafeTravelerFigure from './BlogCafeTravelerFigure'
+import BlogEnglishMenuFigure from './BlogEnglishMenuFigure'
 
 const MEDIA_INSERTIONS = [
   {
@@ -38,6 +39,11 @@ const MEDIA_INSERTIONS = [
     postId: 'how-foreign-tourists-find-and-visit-korean-cafes',
     after: '<p>여행 전에는 검색, 소셜 콘텐츠와 여행 정보를 통해 후보를 발견하고, 현장에서는 지도에서 가까운 카페를 다시 찾을 수 있습니다. 관심을 만든 채널과 마지막 길찾기가 발생하는 채널이 다를 수 있다는 뜻입니다.</p>',
     Figure: BlogCafeTravelerFigure,
+  },
+  {
+    postId: 'yeong-eo-menyupan-mandeuneun-beob-oigug-in-sonnim-i-gugeulmaeb-eseo-siljelo-boneungeos-eun',
+    after: '따라서 영어 메뉴판은 매장 안에서만 보여주면 늦습니다. 구글 비즈니스 프로필, 구글맵 사진, 메뉴 링크, 리뷰 답글과 함께 정리되어야 합니다.',
+    Figure: BlogEnglishMenuFigure,
   },
 ]
 
