@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const routes = ['', 'services', 'foreign-marketing', 'google-map-marketing', 'blog-marketing', 'aeo', 'reddit-marketing', 'case-studies', 'contact', 'news', 'news/[slug]'];
-const components = ['Navbar', 'Footer', 'Hero', 'BrandSystem', 'Services', 'AIDiagnostic', 'MethodStack', 'Process', 'FAQ', 'Contact', 'CaseStudies', 'DiagnosisContactPage', 'DiagnosisModal', 'NestInquiry'];
+const components = ['Navbar', 'Footer', 'Hero', 'BrandSystem', 'Services', 'AIDiagnostic', 'MethodStack', 'Process', 'FAQ', 'Contact', 'CaseStudies', 'ForeignCaseCharts', 'DiagnosisContactPage', 'DiagnosisModal', 'NestInquiry'];
 const files = [
   ...routes.map(route => `app/(korean)/${route ? route + '/' : ''}page.tsx`),
   ...components.map(name => `components/${name}.tsx`),

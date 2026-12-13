@@ -9,7 +9,7 @@ import { languageAlternates } from '@/lib/site-languages'
 export const metadata: Metadata = {
   alternates: { canonical: '/case-studies', languages: languageAlternates('/case-studies') },
   title: '프로젝트 사례 - BlinkAd',
-  description: '블링크애드의 Google 검색·지도 운영 성과와 익명화된 AI 검색 AEO·GEO 진단 프로젝트를 확인하세요.',
+  description: '블링크애드가 Google 검색·지도, 다국어 홈페이지, 광고를 운영하며 측정한 헤어살롱·카페·안과·한식당 사례를 확인하세요.',
 }
 
 export default function CaseStudiesPage() {
