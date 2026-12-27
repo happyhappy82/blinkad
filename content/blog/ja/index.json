@@ -1,5 +1,95 @@
 [
   {
+    "id": "foreign-marketing-how-to-start-by-industry",
+    "title": "外国人マーケティングの始め方、病院・カフェ・飲食店・薬局の業種別に最初にやること",
+    "category": "外国人集客",
+    "excerpt": "初めて外国人のお客様を迎えようとする経営者の方のために、病院・カフェ・飲食店・薬局の業種別に最初の3か月でやることをまとめました。Googleマップの情報、外国語ページ、業種別の準備物と確認する数字を表にしています。",
+    "publishedAt": "2027-01-02",
+    "originalPublishedAt": "2027-01-02",
+    "sourceContentSha256": "dce149a1a3bb2109107a89d692fa5d07cd084d55f36223486052ed0b1e66e3b4",
+    "imageUrl": ""
+  },
+  {
+    "id": "foreign-marketing-agency-selection",
+    "title": "外国人マーケティング代理店の選び方、インフルエンサーから小紅書・Googleマップまで種類別に比較",
+    "category": "外国人集客",
+    "excerpt": "外国人マーケティング代理店は、インフルエンサー、Instagram、小紅書、海外体験レビュー、旅行プラットフォーム出店、Googleマップ・検索、Google広告、外国人患者誘致業のように、それぞれ仕事が異なります。お客様の国別に見るチャネルと、代理店の種類別に確認すること、契約前に尋ねたい7つのことをまとめました。",
+    "publishedAt": "2027-01-01",
+    "originalPublishedAt": "2027-01-01",
+    "sourceContentSha256": "0e2194a11bc43c6824e38f49151a1faa1db5157431a276ad4e41cf4469730cb1",
+    "imageUrl": ""
+  },
+  {
+    "id": "foreign-patient-agency-platform-fee",
+    "title": "外国人患者誘致のエージェンシーとプラットフォーム、手数料の仕組みはどう違う？",
+    "category": "医療機関のマーケティング",
+    "excerpt": "外国人患者の誘致手数料は、保健福祉部告示により医院30%、病院・総合病院20%、上級総合病院15%を超えることができません。エージェンシー・プラットフォーム・直接流入の3つの経路の費用構造と、契約前に確認すべきことを病院の院長向けにまとめました。",
+    "publishedAt": "2026-12-31",
+    "originalPublishedAt": "2026-12-31",
+    "sourceContentSha256": "4879f62800287afeec545cf1964fdd86061a3b52d5a61b81909feb98e905feb2",
+    "imageUrl": ""
+  },
+  {
+    "id": "busan-foreign-tourists-ai-search",
+    "title": "釜山の外国人観光客444万人、初めて来た観光客は釜山のお店をどう探すのか",
+    "category": "外国人集客",
+    "excerpt": "2026年1〜10月に釜山を訪れた外国人は444万1,778人で、47.1%増えました。釜山・海雲台のあるお店では、8週間のウェブサイト訪問521回のうち61回がChatGPTから来ていました。釜山のお店がGoogleマップとウェブサイトをあわせて整えるべき理由をまとめました。",
+    "publishedAt": "2026-12-30",
+    "originalPublishedAt": "2026-12-30",
+    "sourceContentSha256": "128671642f0626907bcfedc38c81401aa054ce42a0b7203f4fa59d1a8cbc5182",
+    "imageUrl": ""
+  },
+  {
+    "id": "chinese-tourists-2027-ai-search-website",
+    "title": "2027年の中国人観光客、ビザなし延長後は韓国のお店をどこで探すのか",
+    "category": "外国人集客",
+    "excerpt": "中国人団体観光客のビザなし入国が2027年12月まで延長されました。中国の生成AI利用者は7億1,100万人で、豆包やDeepSeekはインターネットを検索して回答をつくります。中国のAIの回答にお店が出るために、中国語のウェブサイトに何を書けばよいかをまとめました。",
+    "publishedAt": "2026-12-29",
+    "originalPublishedAt": "2026-12-29",
+    "sourceContentSha256": "384bf7531a73207547f84f20ae7198f4c4f769ccd095aaa044ee79a2c07f8e8a",
+    "imageUrl": ""
+  },
+  {
+    "id": "ai-search-optimization-foreign-tourists-2027",
+    "title": "AI検索最適化：外国人観光客がAIに飲食店を尋ねる2027年にお店がすべきこと",
+    "category": "外国人集客",
+    "excerpt": "GoogleのAIモードの月間利用者は10億人を超え、米国の旅行者の56%が旅行にAIを使いました。2027年2月には韓国政府のAI旅行秘書も登場します。外国人観光客がAIに尋ねたとき、自店が回答に出るように準備すべきことをまとめました。",
+    "publishedAt": "2026-12-28",
+    "originalPublishedAt": "2026-12-28",
+    "sourceContentSha256": "835b6e43da263be98985f0b9f3fe997134771c54107396c1f100e8ef60da177b",
+    "imageUrl": ""
+  },
+  {
+    "id": "foreign-patient-facility-registration-2027",
+    "title": "2027年 外国人患者誘致機関の登録、医療機関の要件（専門医・保険）と登録証まで",
+    "category": "医療機関のマーケティング",
+    "excerpt": "外国人患者を誘致しようとする医療機関は、市・道知事に外国人患者誘致機関の登録をしなければなりません。専門医・賠償責任保険の要件、提出書類、登録証、3年ごとの更新、2027年から追加される登録取消事由を、法律の条文に基づいてまとめました。",
+    "publishedAt": "2026-12-27",
+    "originalPublishedAt": "2026-12-27",
+    "sourceContentSha256": "4a8dddb2194efdbe98f5f8eb56871d25882eff51ff797d1f659f6315a01b0a55",
+    "imageUrl": ""
+  },
+  {
+    "id": "foreign-patient-performance-report-2027",
+    "title": "2027年 外国人患者誘致実績報告の期限と情報システム入力、変更点まとめ",
+    "category": "医療機関のマーケティング",
+    "excerpt": "外国人患者誘致医療機関は、2027年2月末までに2026年の事業実績を市・道知事に報告しなければなりません。報告期限、報告項目、2026年5月から報告に含められるようになった誘致方法・過程と情報システムでの報告を、法律の条文に基づいてまとめました。",
+    "publishedAt": "2026-12-26",
+    "originalPublishedAt": "2026-12-26",
+    "sourceContentSha256": "968474def971387c4668d1b622c142cca8242213d402eb0ffce6b00ba57b3064",
+    "imageUrl": ""
+  },
+  {
+    "id": "foreign-patient-telemedicine-2027",
+    "title": "2027年、韓国の外国人患者向け非対面診療は誘致医療機関のみ可能に",
+    "category": "医療機関のマーケティング",
+    "excerpt": "2027年5月27日から、外国人患者誘致医療機関に所属する医師が、外国人患者の事前・事後管理のために非対面で観察・相談・診断・処方できるようになります。誰が、どこで、何をできるのか、病院が前もって準備すべきことを法律の条文に基づいてまとめました。",
+    "publishedAt": "2026-12-25",
+    "originalPublishedAt": "2026-12-25",
+    "sourceContentSha256": "7a036cccc610ed3d588734e701ebea32262a8453d14e058bbdc21c3911dff6c4",
+    "imageUrl": ""
+  },
+  {
     "id": "organic-marketing-search-traffic-drop",
     "title": "自然検索からの集客、アクセスが減ったら何から確認する？",
     "excerpt": "検索流入が減ったときは、サイト全体か一部の記事かを確認。表示回数・クリック数、アクセスエラー、需要の変化を分けて、必要な作業を考えます。",
