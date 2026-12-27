@@ -90,6 +90,66 @@
     "imageUrl": ""
   },
   {
+    "id": "china-ai-search-visibility",
+    "title": "中国のAI検索での露出、BlinkAdはこう準備します",
+    "category": "外国人集客",
+    "excerpt": "中国のAI検索での露出を準備する経営者・担当者の方に向けて、質問の選定、現在の回答の点検、中国語のブランド情報とコンテンツの補完、再確認の順序を説明します。カフェの例で、任せられる作業をご案内します。",
+    "publishedAt": "2026-11-15",
+    "originalPublishedAt": "2026-11-15",
+    "sourceContentSha256": "553b135f8f033042fad792ec94972a0d979466ec11c543db752bf7d88632656d",
+    "imageUrl": ""
+  },
+  {
+    "id": "dermatology-marketing-skin-care-competition",
+    "title": "皮膚科のマーケティング、韓医院まで美容皮膚に参入する今、より重要になった理由",
+    "category": "医療機関のマーケティング",
+    "excerpt": "韓医学界の美容皮膚教育の動きをもとに、皮膚科のマーケティングの役割を考えます。架空の二つの病院の例で、診療の説明、検索・地図・ホームページのつながり、問い合わせへの準備を説明します。",
+    "publishedAt": "2026-11-11",
+    "originalPublishedAt": "2026-11-11",
+    "sourceContentSha256": "feee5e6ca965d7e4e94695d576d524d1619d8c7b6a18b456bed3e16406e9dd39",
+    "imageUrl": ""
+  },
+  {
+    "id": "geo-marketing-brand-description",
+    "title": "GEOマーケティング、AIが説明するブランドイメージまで確認すべき理由",
+    "category": "外国人集客",
+    "excerpt": "GEOマーケティングを準備するなら、AIが自社をどんな会社として紹介しているかも確認しましょう。コーヒーマシンの販売・設置・研修を行う会社の例で、サービスの強みと事実を正確に説明する方法をお伝えします。",
+    "publishedAt": "2026-11-10",
+    "originalPublishedAt": "2026-11-10",
+    "sourceContentSha256": "410028365cf45249c4dbb1bfefc2b443e7e5aad781806055a82dfee0a28e31dd",
+    "imageUrl": ""
+  },
+  {
+    "id": "seo-consulting-before-website-build",
+    "title": "SEOコンサルティング、ホームページを新しく作る前に受けるべき？",
+    "category": "外国人集客",
+    "excerpt": "検索でお客様を獲得したいホームページなら、内容と機能を確定する前にSEOもあわせて検討しましょう。お客様が読むべき説明を制作依頼に反映する方法をお伝えします。",
+    "publishedAt": "2026-11-09",
+    "originalPublishedAt": "2026-11-09",
+    "sourceContentSha256": "5f6e5fe9bb10225741656b526f506ddcf23cc6c269e11e84273dd45afb77b677",
+    "imageUrl": ""
+  },
+  {
+    "id": "multilingual-seo-translated-website-search",
+    "title": "多言語SEO代行、翻訳したホームページが海外の検索に表示されないときは？",
+    "category": "外国人集客",
+    "excerpt": "翻訳したホームページが海外の検索で表示されないなら、言語別のURLとインデックス登録の状態、サービスの説明、問い合わせ方法をあわせて確認しましょう。多言語SEOを依頼する前に確認すべき内容を説明します。",
+    "publishedAt": "2026-11-09",
+    "originalPublishedAt": "2026-11-09",
+    "sourceContentSha256": "e28dd4b37e595cf17683d65f4d1774be3116910e07547096f6eca2fea038dfe4",
+    "imageUrl": ""
+  },
+  {
+    "id": "google-maps-foreign-language-review-management",
+    "title": "Googleマップの口コミ管理代行、外国語の口コミへの返信も任せられる？",
+    "category": "外国人集客",
+    "excerpt": "外国語のGoogleマップの口コミへの返信も、運用を任せることができます。口コミの確認と翻訳、お店での事実確認、返信の作成と投稿後の確認まで、任せる業務の決め方を説明します。",
+    "publishedAt": "2026-11-09",
+    "originalPublishedAt": "2026-11-09",
+    "sourceContentSha256": "d56596a46becb38d82314abd1c5bc0e40cfa7889ce5427873244111c3ce6e108",
+    "imageUrl": ""
+  },
+  {
     "id": "organic-marketing-search-traffic-drop",
     "title": "自然検索からの集客、アクセスが減ったら何から確認する？",
     "excerpt": "検索流入が減ったときは、サイト全体か一部の記事かを確認。表示回数・クリック数、アクセスエラー、需要の変化を分けて、必要な作業を考えます。",

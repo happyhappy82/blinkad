@@ -90,6 +90,66 @@
     "imageUrl": ""
   },
   {
+    "id": "china-ai-search-visibility",
+    "title": "中国 AI 搜索曝光，BlinkAd 这样准备",
+    "category": "国际客群营销",
+    "excerpt": "面向准备中国 AI 搜索曝光的老板和负责人，说明确定问题、检查当前回答、补充中文品牌信息与内容、再次确认的顺序。以咖啡店为例，介绍可以委托的工作。",
+    "publishedAt": "2026-11-15",
+    "originalPublishedAt": "2026-11-15",
+    "sourceContentSha256": "553b135f8f033042fad792ec94972a0d979466ec11c543db752bf7d88632656d",
+    "imageUrl": ""
+  },
+  {
+    "id": "dermatology-marketing-skin-care-competition",
+    "title": "皮肤科营销：韩医院也进入皮肤美容领域，为什么更显重要",
+    "category": "国际患者营销",
+    "excerpt": "以韩医界开展皮肤美容教育的动向为背景，探讨皮肤科营销的作用。通过两家虚构医院的例子，说明诊疗介绍、搜索·地图·官网的衔接，以及咨询准备。",
+    "publishedAt": "2026-11-11",
+    "originalPublishedAt": "2026-11-11",
+    "sourceContentSha256": "feee5e6ca965d7e4e94695d576d524d1619d8c7b6a18b456bed3e16406e9dd39",
+    "imageUrl": ""
+  },
+  {
+    "id": "geo-marketing-brand-description",
+    "title": "GEO 营销：也要看看 AI 如何描述您的品牌形象",
+    "category": "国际客群营销",
+    "excerpt": "准备 GEO 营销时，也请看看 AI 把我们公司介绍成怎样的企业。以一家销售、安装咖啡机并提供培训的公司为例，介绍如何准确说明服务的优势与事实。",
+    "publishedAt": "2026-11-10",
+    "originalPublishedAt": "2026-11-10",
+    "sourceContentSha256": "410028365cf45249c4dbb1bfefc2b443e7e5aad781806055a82dfee0a28e31dd",
+    "imageUrl": ""
+  },
+  {
+    "id": "seo-consulting-before-website-build",
+    "title": "SEO 咨询，应该在新建官网之前做吗？",
+    "category": "国际客群营销",
+    "excerpt": "如果官网要通过搜索获得客户，请在确定内容和功能之前一并检查 SEO。本文介绍如何把客户需要读到的说明写进制作需求。",
+    "publishedAt": "2026-11-09",
+    "originalPublishedAt": "2026-11-09",
+    "sourceContentSha256": "5f6e5fe9bb10225741656b526f506ddcf23cc6c269e11e84273dd45afb77b677",
+    "imageUrl": ""
+  },
+  {
+    "id": "multilingual-seo-translated-website-search",
+    "title": "多语言 SEO 代运营：翻译好的官网在海外搜索中看不到怎么办？",
+    "category": "国际客群营销",
+    "excerpt": "如果翻译好的官网在海外搜索中看不到，请一并查看各语言网址与索引状态、服务说明和咨询方式。本文说明委托多语言 SEO 之前要确认的内容。",
+    "publishedAt": "2026-11-09",
+    "originalPublishedAt": "2026-11-09",
+    "sourceContentSha256": "e28dd4b37e595cf17683d65f4d1774be3116910e07547096f6eca2fea038dfe4",
+    "imageUrl": ""
+  },
+  {
+    "id": "google-maps-foreign-language-review-management",
+    "title": "Google 地图评价管理代运营，外语评价回复也能委托吗？",
+    "category": "国际客群营销",
+    "excerpt": "Google 地图上的外语评价回复也可以委托运营。本文说明如何确定委托范围：从确认和翻译评价、门店核实事实，到撰写回复及发布后的确认。",
+    "publishedAt": "2026-11-09",
+    "originalPublishedAt": "2026-11-09",
+    "sourceContentSha256": "d56596a46becb38d82314abd1c5bc0e40cfa7889ce5427873244111c3ce6e108",
+    "imageUrl": ""
+  },
+  {
     "id": "organic-marketing-search-traffic-drop",
     "title": "自然获客：搜索流量下降时，应该先检查什么？",
     "excerpt": "网站搜索访问减少后，先区分是全站还是少数文章的变化，再结合展示、点击、访问错误和需求变化，决定需要处理的工作。",
