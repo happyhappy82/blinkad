@@ -1,5 +1,25 @@
 [
   {
+    "id": "taiwan-marketing-taiwanese-tourists-korea",
+    "title": "2027年台湾营销：台湾游客如何找到店铺",
+    "category": "国际客群营销",
+    "excerpt": "2025年访韩台湾游客189万人，排名第三。根据韩国政府调查，整理台湾游客获取信息的渠道与2027年台湾营销的步骤。",
+    "publishedAt": "2027-01-04",
+    "originalPublishedAt": "2027-01-04",
+    "sourceContentSha256": "802486bdf0fef631a81eecbba01db7ff19fe18da476580db9e6e9c876e0a9391",
+    "imageUrl": ""
+  },
+  {
+    "id": "medical-ad-review-foreign-patients",
+    "title": "2027年韩国医疗广告审议：外国患者广告标准",
+    "category": "国际患者营销",
+    "excerpt": "整理2027年适用于外国患者招揽广告的韩国医疗法、医疗海外拓展法，以及外语网站、社交媒体和Google广告的检查标准。",
+    "publishedAt": "2027-01-03",
+    "originalPublishedAt": "2027-01-03",
+    "sourceContentSha256": "9dc2cee3a0b85cd70ce98f438a16f30db518a6a3045bc72db250ff5a53da92cf",
+    "imageUrl": ""
+  },
+  {
     "id": "foreign-marketing-how-to-start-by-industry",
     "title": "外国人营销怎么做：医院、咖啡店、餐厅、药店各行业的第一步",
     "category": "国际客群营销",
@@ -885,12 +905,12 @@
   },
   {
     "id": "gugeul-maibijeuniseu-deunglogbuteo-goanlikkaji-2026nyeon-choisin-gaideu",
-    "title": "Google My Business 从注册到管理：2026年指南",
-    "excerpt": "在韩国经营门店，怎样认领 Google 商家资料、完成验证并安排后续维护？BlinkAd 按七个步骤说明注册与管理中需要确认的条件。",
+    "title": "2027年 Google 商家资料从注册到管理",
+    "excerpt": "根据 Google 帮助中心说明，整理 Google 商家资料的创建与验证步骤、本地排名的决定因素，以及为外国客人需要填写的内容。",
     "category": "Google 商家资料",
     "publishedAt": "2026-11-04",
     "originalPublishedAt": "2026-03-24",
-    "sourceContentSha256": "cbb7f0cc85798426fe9ec35bff38d6fc02bd85f92326d351446b72d494544e8e",
+    "sourceContentSha256": "fd7a70d67705a5a16c2ba8c3ad5582e3217810f0b481d6745b2826cbba0e20ff",
     "imageUrl": ""
   },
   {
